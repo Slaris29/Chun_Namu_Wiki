@@ -203,6 +203,7 @@ var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,M
 t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
 function hide(){t.style.display='none';}
 document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
 var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
 })();
 </script>

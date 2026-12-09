@@ -190,7 +190,7 @@ figure.shot{padding:0}
 <p><a href="../encounter-v/">encounter v</a> 감독의 Purple-Neon Apex에서 3루를 지켰다. 1라운드에는 19타석 타율 <b>.105</b>로 출발했는데, 인플레이 타구가 거의 다 잡힌 불운이 컸다. <s>본인은 억울하다</s> 2라운드 .333, 3라운드 .286으로 올라왔고 홈런 3개는 전부 변화구를 받아친 것이다. <s>직구는 못 치고 변화구만 넘기는 반대로 사는 타자</s> 투수로는 12월 5일 <b>9이닝 1실점 완투승</b>을 거뒀는데, 그 경기 삼진이 딱 1개였다.<sup><a class="fr" href="#fn2" id="r2">[2]</a></sup> 2월 22일에는 반대로 7이닝 9삼진 승리. 팀은 포스트시즌 <b>우승</b>.</p>
 <h3 id="s3-4"><span class="n">3.4.</span>26 썸머</h3>
 <p>출전 기록이 없다.</p>
-<h3 id="s3-5"><span class="n">3.5.</span>포스트시즌</h3><div class="tw"><table class="st"><thead><tr><th>시즌</th><th>팀</th><th>정규시즌</th><th>포스트시즌</th></tr></thead><tbody><tr><th>25 F/W</th><td>Purple-Neon Apex</td><td>2위 (12승 6패)</td><td><b>우승</b></td></tr></tbody></table></div>
+<h3 id="s3-5"><span class="n">3.5.</span>포스트시즌</h3><div class="tw"><table class="st"><thead><tr><th>시즌</th><th>팀</th><th>정규시즌</th><th>포스트시즌</th></tr></thead><tbody><tr><th>25 F/W</th><td>Purple-Neon Apex</td><td>2위 (12승 6패)</td><td><b>우승</b></td></tr></tbody></table></div><div class="tw"><table class="st"><caption>25 F/W 포스트시즌 경기별 기록</caption><thead><tr><th>날짜</th><th>경기</th><th>상대</th><th>결과</th><th>타격</th><th>투구</th></tr></thead><tbody><tr><th>2026-03-08</th><td>준결승</td><td>Shiroko Bluebirds</td><td>승 14:11</td><td>5타수 2안타 1홈런 2삼진</td><td>-</td></tr><tr><th>2026-03-13</th><td>결승 1차전</td><td>Pretty Peaches</td><td>패 3:8</td><td>4타수 1안타 1삼진</td><td>-</td></tr><tr><th>2026-03-14</th><td>결승 2차전</td><td>Pretty Peaches</td><td>승 11:1</td><td>3타수 0안타 1삼진</td><td>-</td></tr><tr><th>2026-03-15</th><td>결승 3차전</td><td>Pretty Peaches</td><td>승 13:1</td><td>1타수 0안타</td><td>-</td></tr></tbody></table></div><p class="meta">포스트시즌 합계 13타수 3안타 1홈런. 분석기 원시 로그 기준이라 공식 기록지와 조금 다를 수 있다.</p><p>준결승에서 홈런 포함 2안타. 결승에서는 8타수 1안타로 조용했다. <s>그래도 반지는 똑같이 받는다</s></p>
 <h3 id="s3-6"><span class="n">3.6.</span>이벤트 리그</h3><div class="todo"><b>채워 주세요</b>WAY 리그(2026년 4~5월) 참가 여부와 소속 팀, 성적</div>
 <h3 id="s3-7"><span class="n">3.7.</span>독립팀</h3><div class="todo"><b>채워 주세요</b>소속 독립팀, 가입 시기, 등번호</div>
 <h3 id="s3-8"><span class="n">3.8.</span>국가대표</h3><div class="todo"><b>채워 주세요</b>국가대표 경력(기수, 포지션, 성적)</div>
@@ -219,6 +219,7 @@ var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,M
 t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
 function hide(){t.style.display='none';}
 document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
 var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
 })();
 </script>
