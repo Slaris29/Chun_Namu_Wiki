@@ -99,6 +99,10 @@ a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius
 .shot img{display:block;max-width:100%;min-width:640px}
 .shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
 figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
 
 .top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
 .top a{color:var(--accent-ink)}
@@ -111,17 +115,19 @@ figure.shot{padding:0}
 .card:hover{border-color:var(--accent);text-decoration:none}
 .card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
 .card .av img{width:100%;height:100%;object-fit:cover}
-.card b{display:block;font-size:17px}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
 .card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
 .lead{font-size:16px}
-
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
 .crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
 .sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
 .notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
 </style>
 </head>
 <body>
-<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../chun/">_Chun</a><a href="../../slaris/" aria-current="page">Slaris</a><a href="../../mangja/">인생최패망자</a></nav></div></div>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수 목록</a><a href="#" aria-current="page">Slaris</a></nav></div></div>
 <main class="sub">
 <p class="crumb">상위 문서: <a href="../">Slaris</a></p>
 <h1>Slaris/스카우팅 리포트</h1>
@@ -161,5 +167,16 @@ figure.shot{padding:0}
 
 <div class="clear"></div>
 </main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
 </body>
 </html>

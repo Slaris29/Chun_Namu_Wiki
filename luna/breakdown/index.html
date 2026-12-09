@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kr_Luna/해체 분석 - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 선수 Kr_Luna의 해체 분석 하위 문서. 타격과 투구를 지표 표와 함께 자세히 풀어 쓴 분석 문서다. 선수 위키의 하위 문서, 야구 분석 리포트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수 목록</a><a href="#" aria-current="page">Kr_Luna</a></nav></div></div>
+<main class="sub">
+<p class="crumb">상위 문서: <a href="../">Kr_Luna</a></p>
+<h1>Kr_Luna/해체 분석</h1>
+<p class="meta">최근 수정: 2026-12-09 · 함께 보기: <a href="../scouting/">Kr_Luna/스카우팅 리포트</a></p>
+<div class="notice">이 문서는 Kr_Luna의 타격과 투구를 구종·코스·카운트·라운드별로 뜯어본 분석이다. 결과는 공식 기록, 세부 지표는 분석기 원시 로그 기준이다. 선수 본인에게 건네는 글이라 말투가 편하다. 2026-12-09 · WBD F/W + 26 썸머 기준 · 190cm 좌투좌타, 1루·3루·포수·투수</div>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#h1"> 한 줄 결론</a></li><li><a href="#s1">1. 공식 기록 흐름</a><ol><li><a href="#h2"> 타격</a></li><li><a href="#h3"> 투구</a></li></ol></li><li><a href="#s2">2. 타격</a><ol><li><a href="#s2-1">2.1. 타구 질: 키 대비로도 리그 최상위</a></li><li><a href="#s2-2">2.2. 밀어치는 장타</a></li><li><a href="#s2-3">2.3. 운: F/W는 손해, 26S는 약간 이득</a></li><li><a href="#s2-4">2.4. 접근법: 26S에 참는 타자로 변신</a></li><li><a href="#s2-5">2.5. 빠른 직구: 오히려 강해짐</a></li><li><a href="#s2-6">2.6. 구종·코스별</a></li><li><a href="#s2-7">2.7. 2스트라이크: 26S의 유일한 큰 구멍</a></li><li><a href="#s2-8">2.8. 스윙 타입</a></li><li><a href="#s2-9">2.9. 시즌·라운드별로 왜 잘했나</a></li></ol></li><li><a href="#s3">3. 투구</a><ol><li><a href="#s3-1">3.1. 구종</a></li><li><a href="#s3-2">3.2. F/W 1R이 최고였던 이유</a></li><li><a href="#s3-3">3.3. 구종별 결과</a></li><li><a href="#s3-4">3.4. 피홈런: 뜬공을 허용하면 넘어간다</a></li><li><a href="#s3-5">3.5. 카운트와 상황</a></li><li><a href="#s3-6">3.6. 운</a></li><li><a href="#s3-7">3.7. 수비 (26S)</a></li></ol></li><li><a href="#s4">4. 리그가 어떻게 상대했나, 다음 시즌은</a><ol><li><a href="#s4-1">4.1. 타자 Kr_Luna를 상대한 방식</a></li><li><a href="#s4-2">4.2. 다음 시즌 전망</a></li></ol></li><li><a href="#s5">5. 강점·약점·보완 포인트</a><ol><li><a href="#h4"> 강점</a></li><li><a href="#h5"> 약점</a></li><li><a href="#h6"> 보완 포인트 3개</a></li></ol></li><li><a href="#h7"> 덤: Slaris와 비교</a></li><li><a href="#h8"> 참고와 한계</a></li></ol></nav>
+<h2 id="h1">한 줄 결론</h2>
+<p>어느 시즌에도 무너지지 않은 리그 상위 10% 타자. 프리시즌부터 26S까지 wOBA .43~.49를 계속 냈고, 25 썸머엔 리그 1위였어. 26S엔 볼넷이 3.7%에서 14.5%로 늘면서 출루형 강타자가 됐어. 남은 구멍은 2스트라이크 이후 바깥쪽이야. 투구는 F/W 1R(RA9 1.62)이 최고였고, 26S엔 뜬공 홈런(타석당 8.3%, 리그 4.5%)이 RA9를 5점대로 올렸어.</p>
+<div class="tw"><table class="st"><thead><tr><th>구분</th><th>F/W</th><th>26S</th></tr></thead><tbody><tr><th>타격 (공식)</th><td>.351/.383/.636, 4HR, wOBA .434</td><td>.390/.478/.695, 5HR, wOBA .491</td></tr><tr><th></th><td>(15위/69)</td><td>(7위/85)</td></tr><tr><th>타구 속도 (키 보정)</th><td>109.9 (+5.6)</td><td>115.9 (+7.9)</td></tr><tr><th>타격 운 (BABIP−기대, 리</th><td>약 −.06 (불운)</td><td>약 +.05 (약간 행운)</td></tr><tr><th>그 보정)</th><td></td><td></td></tr><tr><th>투구 (공식)</th><td>41.2이닝 RA9 4.75 (10위/26)</td><td>22.1이닝 RA9 5.24 (24위/32)</td></tr><tr><th>투구 운</th><td>약 +.07 (행운)</td><td>중립</td></tr></tbody></table></div>
+<p>보완 포인트 3개</p>
+<p class="num">1. 타격: 2스트라이크에선 바깥쪽 존 공을 밀어서 맞히는 짧은 스윙으로 바꾸기. 26S 2S 존 컨택이 37.5%까지 떨어졌어.</p>
+<p class="num">2. 투구: 스플리터·스크류를 존 안 높이로 던지지 않기. 피홈런 17개 중 10개가 이 두 공이야.</p>
+<p class="num">3. 투구: 26S 1R처럼 포심 59%로 몰지 말고, 커브 비중을 늘리기. 커브는 두 시즌 피안타율 .000~.182 였어.</p>
+<h2 id="s1"><span class="n">1.</span>공식 기록 흐름</h2>
+<h3 id="h2">타격</h3>
+<div class="tw"><table class="st"><thead><tr><th>시즌</th><th>타석</th><th>타율/출루/장타</th><th>HR</th><th>K%</th><th>BB%</th><th>wOBA (순위)</th></tr></thead><tbody><tr><th>프리시즌</th><td>65</td><td>.355/.385/.726</td><td>4</td><td>7.7</td><td>1.5</td><td>.468 (4위)</td></tr><tr><th>25 썸머</th><td>43</td><td>.615/.651/1.333</td><td>6</td><td>4.7</td><td>7.0</td><td>.821 (1위)</td></tr><tr><th>F/W 1R</th><td>26</td><td>.375/.423/.667</td><td>1</td><td>3.8</td><td>3.8</td><td>.464</td></tr><tr><th>F/W 2R</th><td>29</td><td>.310/.310/.586</td><td>2</td><td>13.8</td><td>0.0</td><td>.382</td></tr><tr><th>F/W 3R</th><td>26</td><td>.375/.423/.667</td><td>1</td><td>3.8</td><td>7.7</td><td>.463</td></tr><tr><th>26S 1R</th><td>35</td><td>.393/.514/.643</td><td>2</td><td>2.9</td><td>20.0</td><td>.482</td></tr><tr><th>26S 8월</th><td>20</td><td>.389/.450/.667</td><td>1</td><td>30.0</td><td>10.0</td><td>.475</td></tr><tr><th>26S 9월</th><td>14</td><td>.385/.429/.846</td><td>2</td><td>14.3</td><td>7.1</td><td>.535</td></tr></tbody></table></div>
+<p>F/W 2R만 리그 평균 아래로 떨어졌는데, 그 라운드는 리그 전체 타율이 .342까지 오른 타고 구간이었어. Kr_Luna의 타구 속도는 오히려 115.7로 가장 높았어. 볼넷 0개에 땅볼이 많이 잡힌 라운드였어.</p>
+<h3 id="h3">투구</h3>
+<div class="tw"><table class="st"><thead><tr><th>시즌</th><th>이닝</th><th>RA9</th><th>K%</th><th>BB%</th><th>HR%</th></tr></thead><tbody><tr><th>F/W 1R</th><td>16.2</td><td>1.62</td><td>22.4</td><td>0.0</td><td>3.4</td></tr><tr><th>F/W 2R</th><td>13.2</td><td>7.90</td><td>12.1</td><td>0.0</td><td>6.9</td></tr><tr><th>F/W 3R</th><td>11.1</td><td>5.56</td><td>13.7</td><td>2.0</td><td>5.9</td></tr><tr><th>26S 1R</th><td>10.1</td><td>4.35</td><td>8.3</td><td>4.2</td><td>8.3</td></tr><tr><th>26S 8월</th><td>6.0</td><td>4.50</td><td>22.7</td><td>0.0</td><td>4.5</td></tr><tr><th>26S 9월</th><td>6.0</td><td>7.50</td><td>15.4</td><td>0.0</td><td>11.5</td></tr></tbody></table></div>
+<p>볼넷은 거의 없는 투수야. 성적을 가른 건 피홈런이었어.</p>
+<h2 id="s2"><span class="n">2.</span>타격</h2>
+<h3 id="s2-1"><span class="n">2.1.</span>타구 질: 키 대비로도 리그 최상위</h3>
+<ul><li>타구 속도 F/W 109.9 → 26S 115.9. 190cm 기대치(F/W 104.3, 26S 108.0)보다 +5.6 → +7.9로 더벌어졌어.</li><li>배트 스피드 F/W 146.6(리그 140.8), 26S 141.5(리그 138.7).</li><li>강한 타구 비율 59% → 66%.</li><li>경기별 타구 속도 편차도 11.6 → 7.8로 줄었어. 매 경기 꾸준히 세게 맞힌다는 뜻이야.</li></ul>
+<h3 id="s2-2"><span class="n">2.2.</span>밀어치는 장타</h3>
+<ul><li>타구 방향은 두 시즌 다 반대쪽 56~58%, 당김 18~20%.</li><li>공식 홈런 9개 중 원시 로그로 확인된 것은 전부 반대쪽(좌측)이야. 좌타자가 바깥 공이 아니라 몸쪽·가운데 공을 밀어서 넘기는 유형이야.</li><li>26S 발사각 분포: 25~40° 구간이 21% → 34%로 늘었어. 땅볼 비율은 59% → 54%.</li></ul>
+<h3 id="s2-3"><span class="n">2.3.</span>운: F/W는 손해, 26S는 약간 이득</h3>
+<ul><li>F/W BABIP .403, 기대 .489. 리그 보정 후 약 −.06 불운. 특히 F/W 3R(BABIP .364, 기대 .505)이가장 손해였어.</li><li>26S BABIP .467, 기대 .477. 리그가 기대보다 .06 낮게 나온 시즌이라 보정 후 약 +.05. 8월 BABIP .636은 행운이 섞였어.</li><li>두 시즌을 합치면 거의 중립이야. 지금 성적은 실력으로 보면 돼.</li></ul>
+<h3 id="s2-4"><span class="n">2.4.</span>접근법: 26S에 참는 타자로 변신</h3>
+<div class="tw"><table class="st"><thead><tr><th>항목</th><th>F/W</th><th>26S</th><th>26S 리그</th></tr></thead><tbody><tr><th>스윙률</th><td>57%</td><td>47%</td><td>56%</td></tr><tr><th>존 밖 스윙</th><td>45%</td><td>33%</td><td>54%</td></tr><tr><th>한가운데 스윙</th><td>80%</td><td>90%</td><td>56~68%</td></tr><tr><th>초구 스윙</th><td>52%</td><td>42%</td><td>46%</td></tr><tr><th>타석당 투구</th><td>2.78</td><td>3.09</td><td>2.69~2.98</td></tr><tr><th>공식 볼넷%</th><td>3.7</td><td>14.5</td><td>2.7</td></tr></tbody></table></div>
+<ul><li>존 밖 스윙을 33%까지 줄이고 한가운데는 90% 쳤어. 좋은 공만 골라 치는 이상적인 변화야.</li><li>26S 1R은 볼넷 20%로 리그에서 가장 참는 타자 중 하나였어.</li><li>대가도 있었어. 26S 초구 결과는 .312/.375로 F/W(.400/.680)보다 약해졌고, 4구 이상 타석에선 K 32%·BB 32%로 극단적으로 갈렸어.</li></ul>
+<h3 id="s2-5"><span class="n">2.5.</span>빠른 직구: 오히려 강해짐</h3>
+<ul><li>136km 이상 직구 상대: F/W .417/.625(EV 106.0) → 26S .364/1.000(EV 114.1, 홈런 2).</li><li>몸쪽 높은 빠른 직구도 26S .500/1.333, EV 122.</li><li>26S에 리그는 Kr_Luna에게 136km 이상 직구를 23%만 던졌어(리그 평균 33%). 빠른 직구로 정면 승부하는 걸 피했다는 뜻이야.</li></ul>
+<h3 id="s2-6"><span class="n">2.6.</span>구종·코스별</h3>
+<div class="tw"><table class="st"><thead><tr><th>구분</th><th>F/W</th><th>26S</th></tr></thead><tbody><tr><th>직구계</th><td>.422/.756</td><td>.481/1.037 (HR 4)</td></tr><tr><th>브레이킹</th><td>.333/.417</td><td>.421/.579</td></tr><tr><th>오프스피드</th><td>.400/.600</td><td>.417/.583, K 25%</td></tr><tr><th>몸쪽</th><td>.469/.719</td><td>.419/.677</td></tr><tr><th>가운데</th><td>.524/1.095</td><td>.643/1.214</td></tr><tr><th>바깥쪽</th><td>.208/.208</td><td>.308/.615, K 29%</td></tr><tr><th>높게</th><td>.500/.808</td><td>.500/1.062</td></tr><tr><th>낮게</th><td>.286/.400</td><td>.423/.615</td></tr></tbody></table></div>
+<ul><li>유일하게 일관된 약점은 바깥쪽이야. 26S 바깥쪽 헛스윙률 62%, 존 안 바깥 공 컨택 38.5%.</li><li>바깥 변화구·오프스피드 상대: F/W .167, 26S .143(헛스윙 65%).</li></ul>
+<h3 id="s2-7"><span class="n">2.7.</span>2스트라이크: 26S의 유일한 큰 구멍</h3>
+<div class="tw"><table class="st"><thead><tr><th>항목</th><th>F/W 2S</th><th>26S 2S</th></tr></thead><tbody><tr><th>결과</th><td>.450/.700</td><td>.154/.154</td></tr><tr><th>K%</th><td>27%</td><td>44%</td></tr><tr><th>존 컨택</th><td>83%</td><td>37.5%</td></tr><tr><th>존 밖 스윙</th><td>57%</td><td>19%</td></tr></tbody></table></div>
+<ul><li>26S엔 2S에서 유인구는 잘 참았는데(19%), 존 안에 들어온 공을 못 맞혔어.</li><li>리그는 26S에 2S 변화구 비율을 64%까지 올렸어(F/W 41%, 리그 평균 50%). 존 안 바깥쪽 변화구에 대응이 안 됐어.</li><li>26S 8월 K 30%가 이 문제가 가장 두드러진 구간이야.</li></ul>
+<h3 id="s2-8"><span class="n">2.8.</span>스윙 타입</h3>
+<div class="tw"><table class="st"><thead><tr><th>타입</th><th>타구 수</th><th>EV</th><th>발사각</th><th>리그 EV/발사각</th></tr></thead><tbody><tr><th>3 (물리보정)</th><td>33</td><td>116.7</td><td>1.7°</td><td>103.5 / 5.9°</td></tr><tr><th>5 (스윕)</th><td>9</td><td>110.1</td><td>18.0°</td><td>103.6 / 13.2°</td></tr></tbody></table></div>
+<ul><li>26S 2R부터 스윕(5)을 섞었어. 타구 속도는 6.6 내려갔지만 발사각이 18°로 올라가서 9월 장타율 .846이 나왔어.</li><li>다른 선수들은 타입 5에서 크게 무너진 경우가 많았는데, Kr_Luna는 리그 평균보다 여전히 6.5 빠른 타구를 만들었어.</li></ul>
+<h3 id="s2-9"><span class="n">2.9.</span>시즌·라운드별로 왜 잘했나</h3>
+<ul><li>프리시즌·25 썸머: 컨택과 파워를 다 가진 초공격형. 25 썸머 리그 1위.</li><li>F/W: 몸쪽·높은 공을 강하게 반대쪽으로 보냈어(몸쪽 .469, 높게 .500). 바깥쪽(.208)만 약했고, 3R 은 불운했어.</li><li>26S 1R: 유인구를 거의 안 쫓으면서 볼넷 20%. 타구 속도 117.7로 커리어 최고.</li><li>26S 8월: 리그가 빠른 직구 73%·바깥 49%·낮게 61%로 승부를 바꿨고, 2S 존 컨택이 무너져 K 30%. 그래도 BABIP 행운 덕에 결과는 유지됐어.</li><li>26S 9월: 스윕 스윙으로 발사각을 올려 장타율 .846. 리그가 다시 존 48%로 들어왔고, 초구 스윙 77%로 공격적으로 받아쳤어.</li></ul>
+<h2 id="s3"><span class="n">3.</span>투구</h2>
+<h3 id="s3-1"><span class="n">3.1.</span>구종</h3>
+<div class="tw"><table class="st"><thead><tr><th>구종</th><th>F/W 비중</th><th>26S 1R</th><th>26S 2R</th><th>구속</th></tr></thead><tbody><tr><th>포심</th><td>40%</td><td>59%</td><td>41%</td><td>138 → 137 → 135</td></tr><tr><th>스플리터</th><td>24%</td><td>11%</td><td>19%</td><td>약 103~112</td></tr><tr><th>스크류</th><td>13%</td><td>15%</td><td>19%</td><td>약 105~111</td></tr><tr><th>커브</th><td>6%</td><td>9%</td><td>10%</td><td>약 106~116</td></tr><tr><th>싱커·투심</th><td>9%</td><td>5%</td><td>4%</td><td>130~137</td></tr></tbody></table></div>
+<p>스카우팅 등급은 구속 70, 커맨드 70, 구위 50이야. 볼넷을 거의 안 주는 대신 타자에게 맞히게 하는 유형이야.</p>
+<h3 id="s3-2"><span class="n">3.2.</span>F/W 1R이 최고였던 이유</h3>
+<ul><li>피안타율 .158, K 22.4%, RA9 1.62.</li><li>존 투구율 47%로 가장 공격적이었어. 2R 36%, 3R 35%로 내려가면서 결과도 같이 나빠졌어.</li><li>포수는 F/W 내내 _Chun이었어. 리드가 바뀐 게 아니라 존 공략 비율이 줄어든 게 차이야.</li></ul>
+<h3 id="s3-3"><span class="n">3.3.</span>구종별 결과</h3>
+<div class="tw"><table class="st"><thead><tr><th>구종</th><th>F/W</th><th>26S</th></tr></thead><tbody><tr><th>포심</th><td>.246/.509, K 23%</td><td>1R .346/.731 (HR 3), 2R .316/.632</td></tr><tr><th>스플리터</th><td>.269/.538, 땅볼 81% (HR 3)</td><td>2R .308/1.000 (HR 3)</td></tr><tr><th>스크류</th><td>.438/1.000 (HR 3)</td><td>1R .667/1.333, 2R .250 K 50%</td></tr><tr><th>커브</th><td>.182/.273</td><td>.000 (12타석 무안타, 2R K 43%)</td></tr></tbody></table></div>
+<ul><li>커브가 가장 좋은 공인데 비중은 6~10%뿐이야.</li><li>스플리터는 땅볼을 많이 만드는 대신, 뜨면 넘어갔어. 26S 2R 스플리터 피홈런 3개는 모두 존 안에 걸린 공이었어.</li></ul>
+<h3 id="s3-4"><span class="n">3.4.</span>피홈런: 뜬공을 허용하면 넘어간다</h3>
+<ul><li>원시 로그상 피홈런 17개 중 15개가 발사각 25~40° 타구야.</li><li>구종별: 스플리터 6, 포심 6, 스크류 4, 슬라이더 1.</li><li>26S 1R 포심 피홈런 3개는 모두 몸쪽 높은 존이었고, 3개 중 2개는 あおいぬ에게 맞았어.</li><li>26S 피홈런율 8.3%는 리그(4.5%)의 거의 두 배야. 피타구 속도도 F/W 99.0 → 26S 104.3으로 올랐어.</li></ul>
+<h3 id="s3-5"><span class="n">3.5.</span>카운트와 상황</h3>
+<div class="tw"><table class="st"><thead><tr><th>상황</th><th>F/W</th><th>26S 1R</th><th>26S 2R</th></tr></thead><tbody><tr><th>초구 스트라이크</th><td>73%</td><td>65%</td><td>69%</td></tr><tr><th>초구 인플레이</th><td>.391/.674</td><td>.500/.875</td><td>.364/.545</td></tr><tr><th>2스트라이크</th><td>.176, K 53%</td><td>.385, K 27%</td><td>.200, K 47%</td></tr><tr><th>주자 있을 때</th><td>.322/.644</td><td>.357/.643</td><td>.357/.929</td></tr><tr><th>좌타자 상대</th><td>.245/.490</td><td>.222/.556</td><td>.333/.833</td></tr></tbody></table></div>
+<ul><li>2스트라이크까지 가면 강했어(F/W K 53%). 26S 1R만 2S 결정구가 안 먹혔는데, 포심 59%로 몰았던 시기야.</li><li>초구 직구 비중 58~74%에 초구를 맞으면 장타가 많았어.</li></ul>
+<h3 id="s3-6"><span class="n">3.6.</span>운</h3>
+<ul><li>F/W 피BABIP .306, 기대 .402. 리그 보정 후 약 +.07 행운. F/W RA9 4.75는 실제 실력보다 좋게 나온 숫자야.</li><li>26S는 운 중립. 26S RA9 5.24는 피홈런 때문이야.</li></ul>
+<h3 id="s3-7"><span class="n">3.7.</span>수비 (26S)</h3>
+<div class="tw"><table class="st"><thead><tr><th>포지션</th><th>기회</th><th>아웃</th><th>OAA</th><th>백분위</th></tr></thead><tbody><tr><th>1루</th><td>54</td><td>46</td><td>+2.5</td><td>65</td></tr><tr><th>3루</th><td>23</td><td>18</td><td>+0.8</td><td>58</td></tr><tr><th>포수</th><td>7</td><td>7</td><td>+0.5</td><td>95</td></tr></tbody></table></div>
+<p>주 포지션 1루에서 평균보다 약간 위야. 3루도 무난해.</p>
+<h2 id="s4"><span class="n">4.</span>리그가 어떻게 상대했나, 다음 시즌은</h2>
+<h3 id="s4-1"><span class="n">4.1.</span>타자 Kr_Luna를 상대한 방식</h3>
+<ul><li>F/W: 초구 존 투구 33%(리그 46%). 처음부터 존 밖으로 피했어.</li><li>26S: 2S 변화구 64%, 낮게 53%, 몸쪽 높은 빠른 직구 9%(리그 16%).</li><li>26S 8월이 가장 극단적이었어. 존 28%, 초구 존 25%, 빠른 직구 73%, 바깥 49%. 사실상 "존에 안 준다, 2S가 되면 바깥 변화구" 공략이었어.</li><li>9월엔 다시 존 48%, 초구 존 69%로 들어왔다가 장타율 .846을 맞았어.</li></ul>
+<h3 id="s4-2"><span class="n">4.2.</span>다음 시즌 전망</h3>
+<ul><li>타격: 타구 속도와 선구안 모두 리그 최상위라 wOBA .43~.48, 리그 상위 10위권이 기본값이야. 리그가 26S 8월처럼 극단적으로 피하면 볼넷이 늘어나 출루율로 보상받는 구조야. 2S 존 컨택만 F/W 수준(80%대)으로 돌아오면 더 올라갈 수 있어.</li><li>투구: 볼넷이 거의 없는 건 장점이지만, 피홈런을 줄이지 못하면 RA9 4.5~5.5의 3~4선발급이야. 커브 비중을 늘리고 존 공략을 F/W 1R 수준으로 회복하면 RA9 3점대 후반까지 기대할 수 있어.</li></ul>
+<h2 id="s5"><span class="n">5.</span>강점·약점·보완 포인트</h2>
+<h3 id="h4">강점</h3>
+<p class="num">1. 꾸준함: 5개 시즌 연속 리그 상위권, 시즌 중 2경기 넘게 무안타가 이어진 적이 없어.</p>
+<p class="num">2. 키 대비 최상위 타구 속도: 26S 기대치 +7.9.</p>
+<p class="num">3. 선구안: 26S 존 밖 스윙 33%, 볼넷 14.5%.</p>
+<p class="num">4. 빠른 직구 대응: 136km 이상 26S 장타율 1.000.</p>
+<p class="num">5. 투구: 볼넷이 거의 없음: F/W 0.6%, 26S 2.1%.</p>
+<h3 id="h5">약점</h3>
+<p class="num">1. 타격: 바깥쪽: F/W .208, 26S 헛스윙 62%.</p>
+<p class="num">2. 타격: 26S 2스트라이크: .154, K 44%, 존 컨택 37.5%.</p>
+<p class="num">3. 투구: 뜬공 피홈런: 26S 피홈런율 8.3%, 피홈런 대부분이 발사각 25~40°.</p>
+<p class="num">4. 투구: 존 공략 감소: F/W 1R 47% → 이후 31~39%.</p>
+<h3 id="h6">보완 포인트 3개</h3>
+<p class="num">1. 타격: 2S 바깥 존 대응. 2S에서 유인구는 이미 잘 참으니까(19%), 남은 건 존 안 바깥 변화구를 커트하거나 반대쪽으로 굴리는 짧은 스윙이야. F/W엔 2S 존 컨택이 83%였으니 감각은 있어.</p>
+<p class="num">2. 투구: 스플리터·스크류는 무릎 아래로. 이 두 공은 낮게 가면 땅볼을 만들고(F/W 스플리터 땅볼 81%), 존 높이로 걸리면 넘어갔어. 존 안에선 포심, 떨어지는 공은 확실히 존 밑으로 나누기.</p>
+<p class="num">3. 투구: 커브 비중 15% 안팎으로. 두 시즌 피안타율 .000~.182, 26S 2R K 43%. 26S 1R처럼 포심 59%로 몰면 피타구 속도가 바로 올라갔어.</p>
+<h2 id="h7">덤: Slaris와 비교</h2>
+<div class="tw"><table class="st"><thead><tr><th>항목</th><th>Kr_Luna</th><th>Slaris</th></tr></thead><tbody><tr><th>빠른 직구 (26S)</th><td>강해짐 (장타율 1.000)</td><td>F/W 강함 → 26S 타이밍 늦어짐</td></tr><tr><th>26S 선구안</th><td>존 밖 스윙 33%, 볼넷 14.5%</td><td>초구·한가운데 스윙 급감</td></tr><tr><th>스윙 타입 5</th><td>EV 110, 발사각 18°로 장타</td><td>발사각 하락</td></tr><tr><th>투구 약점</th><td>뜬공 피홈런, 존 공략 감소</td><td>26S 2R 존 33.9%, 볼넷 증가</td></tr></tbody></table></div>
+<p>Slaris가 가져올 점</p>
+<ul><li>한가운데는 무조건 친다: Kr_Luna는 26S에 스윙을 줄이면서도 한가운데 스윙은 90%로 올렸어. Slaris는 26S에 한가운데 스윙까지 같이 줄었어. "덜 치되, 칠 공은 반드시 친다"가 핵심이야.</li><li>빠른 직구에 늦지 않는 법: Kr_Luna는 빠른 직구를 당기지 않고 반대쪽으로 보내면서도 홈런을 쳤어 (당김각 −23°). 늦게 맞아도 장타가 되는 스윙 궤도라 참고할 만해.</li></ul>
+<p>Kr_Luna가 Slaris에게서 가져올 점</p>
+<ul><li>몸쪽 깊은 공으로 먹히는 타구 만들기: Slaris는 몸쪽 비율이 높을 때 피홈런이 거의 없었어. Kr_Luna는 피홈런이 뜬공에서 나오니까, 몸쪽 깊게 붙여서 정타를 피하는 공을 하나 가지면 피홈런율을 줄일 수 있어.</li></ul>
+<h2 id="h8">참고와 한계</h2>
+<ul><li>결과(타율·홈런·RA9 등)는 공식 기록, 과정(구속·타구 속도·존·배합)은 분석기 원시 로그 기준이야. 원시 로그는 안타를 조금 많이 세서 원시 로그 피타율·타율은 공식보다 약간 높게 나와.</li><li>시즌당 타석 66~81, 투구 22~41이닝이라 라운드별 숫자는 방향만 봐줘.</li><li>키 보정 타구 속도는 190cm 기대치(F/W 104.3, 26S 108.0) 대비야.</li><li>26S 2R은 8월(공식 26SUM_R2)과 9월로 나눴어. 수비는 분석기 26S 데이터만 있어.</li></ul>
+<div class="clear"></div>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>

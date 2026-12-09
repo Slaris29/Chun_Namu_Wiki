@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>인생최패망자 - WBD 위키</title>
-<meta name="claude:search" content="WBD 리그 선수 인생최패망자(망자)의 위키 문서 뼈대. 프로필 상자, 목차, 플레이 스타일, 시즌별 경력, 통산 기록 표로 구성된다. 선수 위키, 나무위키식 인물 문서.">
+<meta name="claude:search" content="WBD 리그 선수 인생최패망자(망자)의 위키 문서. 프로필 상자, 목차, 플레이 스타일, 시즌별 경력, 포스트시즌, 통산 기록, 수상 내역으로 구성된다. 선수 위키, 나무위키식 인물 문서.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
 <style>
@@ -99,6 +99,10 @@ a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius
 .shot img{display:block;max-width:100%;min-width:640px}
 .shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
 figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
 
 .top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
 .top a{color:var(--accent-ink)}
@@ -111,13 +115,19 @@ figure.shot{padding:0}
 .card:hover{border-color:var(--accent);text-decoration:none}
 .card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
 .card .av img{width:100%;height:100%;object-fit:cover}
-.card b{display:block;font-size:17px}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
 .card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
 .lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
 </style>
 </head>
 <body>
-<div class="top"><div><a class="brand" href="../">WBD 위키</a><nav aria-label="문서 이동"><a href="../">대문</a><a href="../chun/">_Chun</a><a href="../slaris/">Slaris</a><a href="../mangja/" aria-current="page">인생최패망자</a></nav></div></div>
+<div class="top"><div><a class="brand" href="../">WBD 위키</a><nav aria-label="문서 이동"><a href="../">대문</a><a href="../#players">선수 목록</a><a href="#" aria-current="page">인생최패망자</a></nav></div></div>
 <main>
 <h1>인생최패망자</h1>
 <p class="meta">최근 수정: 2026-12-09 · 기록 기준: 공식 통산 기록(프리시즌 ~ 26 썸머) · <b>뼈대 문서</b>: 기록으로 확인되는 내용만 먼저 채웠다</p>
@@ -167,6 +177,7 @@ figure.shot{padding:0}
 <p>통산 11승은 리그 최다승이다. 투구 이닝 4위(112이닝), 탈삼진 3위(98개)로 리그에서 가장 많이 던진 투수 가운데 한 명이며, 타자로도 통산 홈런 10개(8위)를 쳤다. 25 썸머와 25 F/W에 연달아 정규시즌 1위 팀에서 뛰었고, 26 썸머에도 정규시즌 1위 RB 소속이었다.</p>
 
 <h2 id="s2"><span class="n">2.</span>플레이 스타일</h2>
+<div class="notice">자세한 내용은 <a href="breakdown/">인생최패망자/해체 분석</a>과 <a href="scouting/">인생최패망자/스카우팅 리포트</a> 문서 참고.</div>
 <h3 id="s2-1"><span class="n">2.1.</span>타격</h3>
 <p>25 F/W에는 삼진을 감수하고 크게 치는 파워형이었고(72타석 삼진 15개, 장타율 .806), 26 썸머에는 삼진이 4개뿐인 컨택형으로 바뀌었다(62타석, 타율 .339). 26 썸머 홈런 4개는 모두 바깥쪽 공을 친 것이고, 몸쪽 직구와 커브가 약점으로 꼽힌다.</p>
 <h3 id="s2-2"><span class="n">2.2.</span>투구</h3>
@@ -280,7 +291,9 @@ figure.shot{padding:0}
 <ul>
   <li><a href="../chun/">_Chun</a></li>
   <li><a href="../slaris/">Slaris</a></li>
-  <li>인생최패망자/해체 분석, 인생최패망자/스카우팅 리포트 (준비 중)</li>
+
+  <li><a href="breakdown/">인생최패망자/해체 분석</a></li>
+  <li><a href="scouting/">인생최패망자/스카우팅 리포트</a></li>
 </ul>
 <div class="clear"></div>
 
@@ -293,6 +306,7 @@ var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,M
 t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
 function hide(){t.style.display='none';}
 document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
 })();
 </script>
 </body>
