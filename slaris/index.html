@@ -80,8 +80,14 @@ details{border:1px solid var(--line);margin:0 0 14px}
 summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
 details .tw{margin:0;padding:10px}
 .fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
-.fn ol{padding-left:26px;margin:0}
-.fn li{margin-bottom:3px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
 .clear{clear:both}
 .photo img{width:100%;height:100%;object-fit:contain;display:block}
 .gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
@@ -108,6 +114,7 @@ figure.shot{padding:0}
 .card b{display:block;font-size:17px}
 .card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
 .lead{font-size:16px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
 </style>
 </head>
 <body>
@@ -161,6 +168,7 @@ figure.shot{padding:0}
 <p>프리시즌에는 삼진율 30%에 홈런이 하나도 없는 하위권 타자였지만, 25 F/W에 타율 .438, 장타율 .906으로 리그 정상급 타자가 됐고 그해 Purple-Neon Apex의 포스트시즌 우승 멤버가 됐다. 통산 타점 46개는 리그 3위, 홈런 14개는 5위다.</p>
 
 <h2 id="s2"><span class="n">2.</span>플레이 스타일</h2>
+<div class="notice">자세한 내용은 <a href="breakdown/">Slaris/해체 분석</a>과 <a href="scouting/">Slaris/스카우팅 리포트</a> 문서 참고.</div>
 <h3 id="s2-1"><span class="n">2.1.</span>타격</h3>
 <p>장타와 컨택을 함께 갖춘 타자. 삼진이 리그에서 가장 적은 축(삼진율 7.0%, 75명 중 6위)인데 홈런 비율은 5위다. 두 가지가 동시에 상위권인 타자는 리그에 드물다.</p>
 <ul>
@@ -169,7 +177,7 @@ figure.shot{padding:0}
   <li><b>낮은 공</b>: 존 낮은 쪽 공의 평균 타구 속도가 126~127로 리그보다 20 가까이 빠르다. 낮은 공을 퍼 올리는 힘이 가장 큰 무기.</li>
   <li><b>클러치</b>: 득점권 타율 .487. 밀어서 넘긴 홈런도 5개로 방향을 가리지 않는다.</li>
   <li><b>약점</b>: 강하게 맞은 타구가 땅으로 가는 일이 많다(강한 땅볼이 인플레이의 28%, 리그 20%). 커브에 헛스윙이 43%이고, 2스트라이크 이후 낮은 변화구에 삼진이 몰린다. 존 밖 몸쪽 공은 자주 치지만 결과가 나쁘다(.211).</li>
-  <li><b>볼넷</b>: 통산 224타석에서 볼넷 0개. 유인구는 잘 참는 편인데 볼넷이 되기 전에 존 안 공을 쳐서 끝낸다.<sup><a href="#fn1" id="r1">[1]</a></sup></li>
+  <li><b>볼넷</b>: 통산 224타석에서 볼넷 0개. 유인구는 잘 참는 편인데 볼넷이 되기 전에 존 안 공을 쳐서 끝낸다.<sup><a class="fr" href="#fn1" id="r1">[1]</a></sup></li>
 </ul>
 
 <h3 id="s2-2"><span class="n">2.2.</span>투구</h3>
@@ -177,7 +185,7 @@ figure.shot{padding:0}
 <p>약점은 직구 의존. 직구 계열이 68%로 리그(60%)보다 높고, 피홈런 9개 가운데 7개가 직구였다. 변화구는 오히려 리그 상위급이라(커브 헛스윙 48%) 비중을 늘릴 여지가 크다는 평가. 26 썸머 1라운드에는 몸쪽 승부 비중을 60%까지 올려 16이닝 동안 홈런을 하나도 맞지 않았다.</p>
 
 <h3 id="s2-3"><span class="n">2.3.</span>수비와 주루</h3>
-<p>내야와 외야를 모두 본다. 25 썸머에는 외야수로 지명돼 도루 9개로 공동 도루왕에 올랐고 베스트수비상도 받았다. 25 F/W부터는 190cm 아바타로 3루와 1루를 주로 보면서 도루가 0개가 됐다. <s>키를 얻고 발을 잃었다</s> 외야로 나가는 날에는 175cm 안팎의 아바타를 쓴다.<sup><a href="#fn2" id="r2">[2]</a></sup></p>
+<p>내야와 외야를 모두 본다. 25 썸머에는 외야수로 지명돼 도루 9개로 공동 도루왕에 올랐고 베스트수비상도 받았다. 25 F/W부터는 190cm 아바타로 3루와 1루를 주로 보면서 도루가 0개가 됐다. <s>키를 얻고 발을 잃었다</s> 외야로 나가는 날에는 175cm 안팎의 아바타를 쓴다.<sup><a class="fr" href="#fn2" id="r2">[2]</a></sup></p>
 
 <h2 id="s3"><span class="n">3.</span>선수 경력</h2>
 <h3 id="s3-1"><span class="n">3.1.</span>프리시즌</h3>
@@ -321,18 +329,28 @@ figure.shot{padding:0}
 <h2 id="s9"><span class="n">9.</span>관련 문서</h2>
 <ul>
   <li><a href="../chun/">_Chun</a></li>
-  <li><a href="../docs/slaris-breakdown.pdf">Slaris 투타 해체 분석 (PDF)</a></li>
-  <li><a href="../docs/slaris-scouting.pdf">Slaris 스카우팅 리포트 (PDF)</a></li>
+  <li><a href="breakdown/">Slaris/해체 분석</a></li>
+  <li><a href="scouting/">Slaris/스카우팅 리포트</a></li>
 </ul>
 <div class="clear"></div>
 
 <section class="fn" aria-label="각주">
   <ol>
-    <li id="fn1">리그 전체 볼넷률이 2% 안팎이라 볼넷 0개가 드문 일은 아니다. <a href="#r1">↑</a></li>
-    <li id="fn2">경기 로그에 기록된 아바타 키 기준. 키가 크면 타격과 투구의 힘이 좋아지고, 작으면 주루와 수비 범위가 좋아지는 게임 특성 때문이다. <a href="#r2">↑</a></li>
+    <li id="fn1"><a class="fb" href="#r1" title="본문으로 돌아가기">[1]</a> 리그 전체 볼넷률이 2% 안팎이라 볼넷 0개가 드문 일은 아니다.</li>
+    <li id="fn2"><a class="fb" href="#r2" title="본문으로 돌아가기">[2]</a> 경기 로그에 기록된 아바타 키 기준. 키가 크면 타격과 투구의 힘이 좋아지고, 작으면 주루와 수비 범위가 좋아지는 게임 특성 때문이다.</li>
   </ol>
 </section>
 
 </main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+})();
+</script>
 </body>
 </html>
