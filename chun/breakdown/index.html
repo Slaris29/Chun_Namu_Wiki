@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>_Chun/해체 분석 - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 선수 _Chun의 해체 분석 하위 문서. 타격과 투구를 지표 표와 함께 자세히 풀어 쓴 분석 문서다. 선수 위키의 하위 문서, 야구 분석 리포트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수 목록</a><a href="#" aria-current="page">_Chun</a></nav></div></div>
+<main class="sub">
+<p class="crumb">상위 문서: <a href="../">_Chun</a></p>
+<h1>_Chun/해체 분석</h1>
+<p class="meta">최근 수정: 2026-12-09 · 함께 보기: <a href="../scouting/">_Chun/스카우팅 리포트</a></p>
+<div class="notice">이 문서는 _Chun의 타격과 투구를 구종·코스·카운트·라운드별로 뜯어본 분석이다. 결과는 공식 기록, 세부 지표는 분석기 원시 로그 기준이다. 선수 본인에게 건네는 글이라 말투가 편하다.</div>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#h1"> 한 줄 결론</a></li><li><a href="#s1">1. 공식 기록 흐름</a><ol><li><a href="#h2"> 타격</a></li><li><a href="#h3"> 투구</a></li></ol></li><li><a href="#s2">2. 타격 해체</a><ol><li><a href="#s2-1">2.1. 타구 질: 세게 치고, 반대로 친다</a></li><li><a href="#s2-2">2.2. 홈런 내역</a></li><li><a href="#s2-3">2.3. 어프로치</a></li><li><a href="#s2-4">2.4. 구종·구속별</a></li><li><a href="#s2-5">2.5. 코스별</a></li><li><a href="#s2-6">2.6. 카운트</a></li><li><a href="#s2-7">2.7. 상황·투수 유형·흐름</a></li><li><a href="#s2-8">2.8. 운 (BABIP vs 기대 BABIP)</a></li><li><a href="#s2-9">2.9. 시즌·라운드별: 왜 잘했고 왜 못했나</a></li></ol></li><li><a href="#s3">3. 투구 해체</a><ol><li><a href="#s3-1">3.1. 레퍼토리</a></li><li><a href="#s3-2">3.2. 존 공략과 코스</a></li><li><a href="#s3-3">3.3. 카운트별 배합</a></li><li><a href="#s3-4">3.4. 2스트라이크 결정구</a></li><li><a href="#s3-5">3.5. 볼 배합 흐름</a></li><li><a href="#s3-6">3.6. 주자·체력·상대 타자 수준</a></li><li><a href="#s3-7">3.7. 피홈런 내역</a></li><li><a href="#s3-8">3.8. 운</a></li><li><a href="#s3-9">3.9. 시즌·라운드별: 왜 잘했고 왜 못했나</a></li><li><a href="#s3-10">3.10. 포지션·수비</a></li></ol></li><li><a href="#s4">4. 상대 수준·리그 공략법·다음 시즌 시나리오</a><ol><li><a href="#s4-1">4.1. 상대 투수 수준별 타격</a></li><li><a href="#s4-2">4.2. 리그가 춘을 공략한 방법</a></li><li><a href="#s4-3">4.3. 다음 시즌 시나리오</a></li></ol></li><li><a href="#s5">5. 강점·약점·보완 포인트</a><ol><li><a href="#h4"> 타격</a></li><li><a href="#h5"> 투구</a></li></ol></li><li><a href="#h6"> 덤: Slaris와 비교</a></li><li><a href="#h7"> 참고와 한계</a></li></ol></nav>
+<p>공식 기록(프리시즌·25 썸머·25 F/W·26 썸머, 라운드별)과 분석기 원시 투구 로그(F/W 63경기 + 26 썸머 72경기)를 합쳐서 봤어. 결과(타율·홈런·RA9)는 공식 기록, 과정(타구 속도·발사각·스윙·구종)은 원시 로그 기준이야. 원시 로그는 공식보다 안타가 조금 많게 잡히니까 세부 숫자는 경향으로 읽으면 돼.</p>
+<h2 id="h1">한 줄 결론</h2>
+<p>춘은 190cm 포수·1루수 투타겸업이고, 타격은 <strong>밀어서 담장을 넘기는 장타자</strong>야. 타구의 절반 넘게 반대쪽으로 가는데, 그 방향으로 EV 130짜리 홈런이 나와. F/W엔 80타석 12홈런(wOBA .542, 리그 4위)이었고, 26 썸머엔 타구 속도가 더 세졌는데(EV 109 → 116) 발사각이 땅으로 내려가면서(11.5° → 1.3°) 홈런이 줄고 삼진이 늘었어. 투구는 구위로 압도하는 유형이 아니라 <strong>구석 제구 + 스크류·스플리터</strong>로 사는 투수고, 26 썸머 2라운드부터 스크류 비중을 올리면서 삼진형으로 바뀌었어.</p>
+<div class="tw"><table class="st"><thead><tr><th>구분</th><th>F/W</th><th>26 썸머</th><th>한 줄 해석</th></tr></thead><tbody><tr><td>타격 wOBA (순위)</td><td>.542 (4/69)</td><td>.406 (28/85)</td><td>F/W 3R 부진은 불운, 26S는 실력대로</td></tr><tr><td>홈런 / 타석</td><td>12 / 80</td><td>5 / 66</td><td>발사각이 내려가며 홈런 감소</td></tr><tr><td>삼진율 / 볼넷율</td><td>10% / 0%</td><td>18.2% / 0%</td><td>볼넷 0은 두 시즌 다 그대로</td></tr><tr><td>평균 EV (원시)</td><td>109.2</td><td>115.8</td><td>키 190 기대치(108)보다 +8, 파워는 진짜</td></tr><tr><td>투구 RA9 (순위)</td><td>7.30 (20/26)</td><td>5.24 (25/32)</td><td>26S 2R 3.21은 운이 일부 섞임</td></tr><tr><td>투구 K%</td><td>13.5%</td><td>19.1%</td><td>스크류 비중 22→34%로 헛스윙 증가</td></tr></tbody></table></div>
+<p><strong>보완 포인트 세 가지</strong></p>
+<ol><li><p><strong>타격: 발사각 되찾기.</strong> 26S 타구의 46%가 음수 발사각(땅볼)이었고, 장타가 나오는 10~40° 구간은 F/W 50% → 26S 45%로 줄었어. 낮은 공을 퍼 올리지 말고 높은 쪽 존에서 승부하는 게 열쇠야.</p></li><li><p><strong>타격: 2스트라이크와 긴 타석.</strong> 26S 2S 삼진율 48%, 4구 이상 타석 삼진율 42%. 2S에서 바깥·낮은 변화구 추격을 줄이는 게 다음 단계야.</p></li><li><p><strong>투구: 이른 카운트 존 안 직구와 주자 있을 때.</strong> 피홈런 14개 중 9개가 0-0·0-1 이른 카운트였고(초구 0-0만 6개), 주자 있을 때 피안타율이 F/W .441, 26S 1R .517로 크게 올라가.</p></li></ol>
+<h2 id="s1"><span class="n">1.</span>공식 기록 흐름</h2>
+<h3 id="h2">타격</h3>
+<div class="tw"><table class="st"><thead><tr><th>기간</th><th>타석</th><th>타율/출루/장타</th><th>홈런</th><th>K%</th><th>wOBA (순위)</th></tr></thead><tbody><tr><td>프리시즌 (참고)</td><td>6</td><td>.000/.000/.000</td><td>0</td><td>16.7%</td><td>—</td></tr><tr><td>25 썸머</td><td>29</td><td>.448/.448/.621</td><td>1</td><td>6.9%</td><td>.463</td></tr><tr><td>25 F/W</td><td>80</td><td>.385/.400/.885</td><td>12</td><td>10.0%</td><td>.542 (4/69)</td></tr><tr><td>26 썸머</td><td>66</td><td>.318/.318/.636</td><td>5</td><td>18.2%</td><td>.406 (28/85)</td></tr></tbody></table></div>
+<div class="tw"><table class="st"><thead><tr><th>라운드</th><th>타석</th><th>타율/장타</th><th>홈런</th><th>K%</th><th>wOBA</th></tr></thead><tbody><tr><td>F/W 1R</td><td>24</td><td>.348/.739</td><td>3</td><td>8.3%</td><td>.473</td></tr><tr><td>F/W 2R</td><td>29</td><td>.571/1.429</td><td>7</td><td>6.9%</td><td>.838</td></tr><tr><td>F/W 3R</td><td>27</td><td>.222/.444</td><td>2</td><td>14.8%</td><td>.284</td></tr><tr><td>26S 1R</td><td>33</td><td>.303/.667</td><td>3</td><td>12.1%</td><td>.410</td></tr><tr><td>26S 2R (8월)</td><td>21</td><td>.333/.524</td><td>1</td><td>28.6%</td><td>.369</td></tr><tr><td>26S 2R (9월)</td><td>12</td><td>.333/.750</td><td>1</td><td>16.7%</td><td>.456</td></tr></tbody></table></div>
+<p>25 썸머엔 컨택형(삼진 6.9%, 장타율 .621)이었는데 F/W에서 장타형으로 확 바뀌었어. F/W 2라운드 29타석 7홈런은 리그 전체를 봐도 손꼽히는 폭발이야. 볼넷은 통산 0개라서 출루율이 타율과 거의 같아.</p>
+<h3 id="h3">투구</h3>
+<div class="tw"><table class="st"><thead><tr><th>기간</th><th>이닝</th><th>RA9 (순위)</th><th>K%</th><th>BB%</th><th>승-패</th></tr></thead><tbody><tr><td>25 썸머</td><td>14.3</td><td>7.54</td><td>5.3%</td><td>1.8%</td><td>0-3 (1세이브)</td></tr><tr><td>25 F/W</td><td>37.0</td><td>7.30 (20/26)</td><td>13.5%</td><td>0.6%</td><td>4-2</td></tr><tr><td>26 썸머</td><td>34.3</td><td>5.24 (25/32)</td><td>19.1%</td><td>0.7%</td><td>4-2</td></tr></tbody></table></div>
+<div class="tw"><table class="st"><thead><tr><th>라운드</th><th>이닝</th><th>RA9</th><th>K%</th></tr></thead><tbody><tr><td>F/W 1R</td><td>15.0</td><td>2.40</td><td>18.5%</td></tr><tr><td>F/W 2R</td><td>11.3</td><td>11.91</td><td>9.3%</td></tr><tr><td>F/W 3R</td><td>10.7</td><td>9.28</td><td>12.5%</td></tr><tr><td>26S 1R</td><td>15.3</td><td>7.04</td><td>11.9%</td></tr><tr><td>26S 2R (8월)</td><td>14.0</td><td>3.21</td><td>20.0%</td></tr><tr><td>26S 2R (9월)</td><td>5.0</td><td>5.40</td><td>42.1%</td></tr></tbody></table></div>
+<p>볼넷은 거의 안 주는(두 시즌 합쳐 BB% 0.7%) 대신 존 안에서 맞는 투수야. 라운드마다 결과가 크게 출렁였는데, 그 이유는 3장에서 풀었어.</p>
+<h2 id="s2"><span class="n">2.</span>타격 해체</h2>
+<h3 id="s2-1"><span class="n">2.1.</span>타구 질: 세게 치고, 반대로 친다</h3>
+<div class="tw"><table class="st"><thead><tr><th>지표</th><th>F/W</th><th>26 썸머</th><th>리그 (26S)</th></tr></thead><tbody><tr><td>평균 EV</td><td>109.2</td><td>115.8</td><td>약 103</td></tr><tr><td>하드히트 비율</td><td>60%</td><td>63%</td><td>약 44%</td></tr><tr><td>평균 발사각</td><td>11.5°</td><td>1.3°</td><td>약 8°</td></tr><tr><td>땅볼 비율</td><td>43%</td><td>52%</td><td>—</td></tr><tr><td>당겨친 타구 / 센터 / 밀어친 타구</td><td>19 / 29 / 53%</td><td>15 / 30 / 56%</td><td>밀어친 타구가 더 많은 편</td></tr><tr><td>평균 배트 스피드</td><td>140.6</td><td>144.0</td><td>138.7</td></tr></tbody></table></div>
+<ul><li><p><strong>키 보정 EV</strong>: 26S 190cm 기대 EV가 약 108인데 춘은 115.8이라 +8 정도야. 앞서 본 Slaris(+5.4), 라후이(+5.2)보다도 높은 수준이야. 파워 자체는 리그 최상위권이야.</p></li><li><p><strong>밀어치기 장타</strong>: 타구의 절반 이상이 반대쪽으로 가. 당김 각도 평균이 F/W −9.7°, 26S −13.7°로 리그(−7°)보다 반대쪽이고, 직구 상대로는 −17~−20°까지 가. 보통 이건 &#39;늦었다&#39;는 신호인데, 춘은 늦게 맞아도 반대쪽으로 EV 130 홈런이 나와서 약점이 아니라 스타일이야.</p></li><li><p><strong>발사각이 양극단</strong>: 타구가 &#39;땅볼 아니면 25~40° 뜬공&#39;으로 갈렸어. 라인드라이브 구간(10~25°)이 F/W 6%, 26S 15%뿐이야. EV 120 이상 + 25~40° 타구 22개는 안타율 .91로 거의 다 장타였고, EV 120 이상 + 음수 발사각 20개는 .50에 그쳤어. <strong>같은 세기로 쳐도 각도에 따라 결과가 완전히 갈린다</strong>는 게 춘 타격의 핵심이야.</p></li></ul>
+<h3 id="s2-2"><span class="n">2.2.</span>홈런 내역</h3>
+<div class="tw"><table class="st"><thead><tr><th>시즌</th><th>홈런</th><th>구종 (구속)</th><th>방향</th><th>특징</th></tr></thead><tbody><tr><td>F/W</td><td>12</td><td>패스트볼 140, 슬라이더 126·100, 스플리터 127, 패스트볼 125, 포심 130 등</td><td>밀어서 대부분</td><td>구종 안 가리고 초구·1-1 등 이른 카운트</td></tr><tr><td>26S</td><td>5</td><td>포심 140 ×3, 슬라이더 98, 스플리터 99</td><td>밀어서 4, 센터 1</td><td>140 포심 3개 모두 반대쪽, EV 130·발사각 25~26°</td></tr></tbody></table></div>
+<p>26S 홈런 5개 중 3개가 리그 최고 구속인 140 포심을 밀어서 넘긴 거야. 빠른 직구에 밀리는 게 아니라 <strong>빠른 직구를 반대쪽으로 넘기는 힘</strong>이 있다는 증거야. 홈런 발사각은 거의 25~29°로 일정해.</p>
+<h3 id="s2-3"><span class="n">2.3.</span>어프로치</h3>
+<div class="tw"><table class="st"><thead><tr><th>지표</th><th>F/W</th><th>26S 1R</th><th>26S 2R (8월)</th><th>26S 2R (9월)</th><th>리그</th></tr></thead><tbody><tr><td>스윙률</td><td>60%</td><td>47%</td><td>61%</td><td>50%</td><td>약 58%</td></tr><tr><td>존 안 스윙</td><td>63%</td><td>46%</td><td>57%</td><td>69%</td><td>약 61%</td></tr><tr><td>한가운데 스윙</td><td>85%</td><td>100%</td><td>50%</td><td>0% (소표본)</td><td>약 62%</td></tr><tr><td>존 밖 스윙</td><td>58%</td><td>48%</td><td>64%</td><td>42%</td><td>약 55%</td></tr><tr><td>초구 스윙</td><td>38%</td><td>29%</td><td>43%</td><td>38%</td><td>약 48%</td></tr><tr><td>타석당 투구</td><td>2.58</td><td>3.00</td><td>2.81</td><td>2.92</td><td>약 2.75</td></tr></tbody></table></div>
+<ul><li><p>초구 스윙이 리그보다 10%p 이상 낮아. 첫 공을 보고 들어가는 타자야.</p></li><li><p><strong>26S 1R은 존 안 스윙이 46%까지 떨어졌어</strong>(F/W 63%). 한가운데는 다 쳤지만 존 가장자리는 거의 흘려보냈고, 그만큼 타석이 길어져 4구 이상 타석 비중이 23% → 35%로 올라갔어.</p></li><li><p><strong>26S 2R(8월)엔 반대로 존 밖 스윙이 64%로 늘었어.</strong> 한가운데 스윙은 50%로 떨어졌고, 이때 삼진율 28.6%가 나왔어. 존 밖 공을 쫓고 한가운데는 놓친 거라 가장 나쁜 조합이었어.</p></li><li><p>볼넷 0은 &#39;참는&#39; 문제라기보다 3볼까지 가는 타석 자체가 거의 없어서야(3볼 카운트 투구 11개). 대신 볼카운트 3-1·3-2에서도 다 휘둘렀어.</p></li></ul>
+<div class="tw"><table class="st"><thead><tr><th>타석 길이</th><th>F/W 타율/장타 · K%</th><th>26S 타율/장타 · K%</th></tr></thead><tbody><tr><td>1구</td><td>.294/1.176 · 0%</td><td>.375/.688 · 0%</td></tr><tr><td>2~3구</td><td>.465/1.023 · 0%</td><td>.429/.821 · 10.7%</td></tr><tr><td>4구 이상</td><td>.368/.474 · 42.1%</td><td>.292/.500 · 41.7%</td></tr></tbody></table></div>
+<p>3구 안에 끝나면 장타가 쏟아지고, 4구 넘어가면 삼진이 42%야. 26S 성적 하락의 상당 부분이 &#39;긴 타석이 늘어난 것&#39;으로 설명돼.</p>
+<h3 id="s2-4"><span class="n">2.4.</span>구종·구속별</h3>
+<div class="tw"><table class="st"><thead><tr><th>구종</th><th>타석</th><th>타율/장타</th><th>헛스윙</th><th>EV</th><th>리그 타율/장타</th></tr></thead><tbody><tr><td>포심</td><td>37</td><td>.486/1.108 (홈런 7)</td><td>24%</td><td>113.4</td><td>.328/.588</td></tr><tr><td>패스트볼</td><td>14</td><td>.571/1.143</td><td>18%</td><td>106.2</td><td>.335/.544</td></tr><tr><td>스플리터</td><td>20</td><td>.450/1.000</td><td>31%</td><td>118.3</td><td>.356/.551</td></tr><tr><td>슬라이더</td><td>16</td><td>.400/1.067</td><td>22%</td><td>110.8</td><td>.333/.621</td></tr><tr><td>커브</td><td>18</td><td>.389/.500</td><td>15%</td><td>118.8</td><td>.294/.482</td></tr><tr><td>스크류</td><td>14</td><td>.077/.077</td><td>41%</td><td>112.6</td><td>.295/.473</td></tr><tr><td>커터</td><td>5</td><td>.000/.000</td><td>17%</td><td>97.0</td><td>.271/.450</td></tr></tbody></table></div>
+<ul><li><p>직구는 확실한 먹잇감이야. 포심 장타율 1.108, 홈런 7개.</p></li><li><p><strong>스크류가 유일한 약점이야.</strong> 13타수 1안타, 헛스윙 41%. 스크류는 대부분 존 밖(존 비율 14%)으로 들어오는데 절반을 휘둘렀어.</p></li><li><p>커브는 세게 맞혀도(EV 118.8) 발사각 −22°로 땅볼만 나와서 장타가 없어.</p></li></ul>
+<div class="tw"><table class="st"><thead><tr><th>구속대 (모든 구종)</th><th>타석</th><th>타율/장타</th><th>헛스윙</th><th>리그 타율/장타</th></tr></thead><tbody><tr><td>~115</td><td>57</td><td>.382/.727</td><td>33%</td><td>.324/.546</td></tr><tr><td>115~125</td><td>23</td><td>.261/.435</td><td>18%</td><td>.361/.608</td></tr><tr><td>125~130</td><td>19</td><td>.421/1.158</td><td>21%</td><td>.353/.605</td></tr><tr><td>130~137</td><td>13</td><td>.462/.846</td><td>26%</td><td>.330/.550</td></tr><tr><td>137+</td><td>37</td><td>.432/.973</td><td>19%</td><td>.304/.539</td></tr></tbody></table></div>
+<p>빠른 공일수록 강해. 137 이상 직구 상대 .432/.973이고 헛스윙도 19%로 낮아. 오히려 115~125 구간(느린 직구·빠른 변화구)이 가장 약했어.</p>
+<h3 id="s2-5"><span class="n">2.5.</span>코스별</h3>
+<ul><li><p><strong>높은 공</strong>: F/W 장타율 1.174(홈런 6), 26S 1.000. 높은 공을 칠 땐 발사각이 살아나서(F/W 18°) 장타가 나와.</p></li><li><p><strong>낮은 공</strong>: EV는 가장 센데(26S 119) 발사각이 −3°라 땅볼이 돼. 26S 낮은 공 장타율 .571.</p></li><li><p><strong>바깥쪽</strong>: F/W .500/1.227로 오히려 최고. 밀어치는 스타일이라 바깥 공을 그대로 반대쪽으로 보내. 26S엔 .320/.600, K 24%로 떨어졌어.</p></li><li><p><strong>몸쪽</strong>: F/W .366/.659, 26S .387/.581. 맞히긴 하는데 장타가 덜 나와. 몸쪽 공은 발사각이 26S −1.7°로 땅볼 비율 62%였어.</p></li></ul>
+<p>정리하면 <strong>&#39;높고 바깥&#39;이 춘의 핫존, &#39;낮고 몸쪽&#39;이 땅볼 존</strong>이야.</p>
+<h3 id="s2-6"><span class="n">2.6.</span>카운트</h3>
+<div class="tw"><table class="st"><thead><tr><th>카운트</th><th>타석 종료</th><th>타율/장타</th><th>스윙률 (리그)</th></tr></thead><tbody><tr><td>0-0</td><td>33</td><td>.333/.939</td><td>37% (48%)</td></tr><tr><td>0-1</td><td>24</td><td>.565/1.217</td><td>60% (67%)</td></tr><tr><td>1-0</td><td>16</td><td>.533/1.133</td><td>55% (52%)</td></tr><tr><td>1-1</td><td>14</td><td>.286/.786</td><td>61% (65%)</td></tr><tr><td>0-2</td><td>17</td><td>.294/.529</td><td>87% (72%)</td></tr><tr><td>1-2</td><td>16</td><td>.438/.562</td><td>91% (71%)</td></tr><tr><td>2-2</td><td>9</td><td>.111/.111</td><td>100% (72%)</td></tr></tbody></table></div>
+<ul><li><p><strong>초구를 보내고 0-1에서 치는 게 춘의 최고 패턴이야.</strong> 0-1 .565/1.217.</p></li><li><p>2S에서 스윙률이 87~100%로 리그(71~72%)보다 훨씬 높아. 2-2에선 9번 다 휘둘러 1안타. 2S 존 밖 스윙도 26S 84%였어.</p></li><li><p>26S 2S 성적: .240/.400, 삼진율 48%(F/W 38%).</p></li></ul>
+<h3 id="s2-7"><span class="n">2.7.</span>상황·투수 유형·흐름</h3>
+<div class="tw"><table class="st"><thead><tr><th>상황</th><th>타석</th><th>타율/장타</th><th>K%</th></tr></thead><tbody><tr><td>지고 있을 때</td><td>55</td><td>.315/.685</td><td>7.3%</td></tr><tr><td>동점</td><td>41</td><td>.317/.512</td><td>24.4%</td></tr><tr><td>1~3점 앞설 때</td><td>36</td><td>.486/1.171</td><td>11.1%</td></tr><tr><td>4점 이상 앞설 때</td><td>17</td><td>.588/1.176</td><td>17.6%</td></tr></tbody></table></div>
+<ul><li><p>동점 상황에서 삼진율이 24%로 확 올라가. 접전일수록 힘이 들어가는 패턴이야.</p></li><li><p>경기 4번째 타석 .435/.935(홈런 6)로 뒤로 갈수록 강해. 같은 투수를 두 번째 볼 때 존 밖 스윙이 70%로 늘었다가 세 번째부터 다시 줄었어.</p></li><li><p><strong>볼 배합</strong>: 직구 다음 직구엔 .286/.657, 변화구 다음 직구엔 .583/1.083. 변화구 뒤에 오는 직구를 놓치지 않아. 반대로 변화구 다음 변화구엔 .238/.381로 약해.</p></li><li><p><strong>좌투수</strong>: 26S 9타석 .556/1.333(소표본). 우투수 상대 26S .339/.576.</p></li><li><p><strong>경기 기복</strong>: F/W 18경기 중 무안타 4경기, 홈런 경기 9경기(장타형 기복). 26S 16경기 중 무안타 1경기뿐이고 최장 무안타 1경기. 26S는 홈런은 줄었지만 꾸준했어.</p></li></ul>
+<h3 id="s2-8"><span class="n">2.8.</span>운 (BABIP vs 기대 BABIP)</h3>
+<p>리그 전체는 실제 BABIP가 기대보다 약 .03~.06 낮게 잡혀서, 그 차이를 기준으로 봤어.</p>
+<div class="tw"><table class="st"><thead><tr><th>라운드</th><th>BABIP</th><th>기대 BABIP</th><th>차이</th><th>리그 차이</th><th>판정</th></tr></thead><tbody><tr><td>F/W 1R</td><td>.333</td><td>.447</td><td>−.114</td><td>−.065</td><td>약간 불운</td></tr><tr><td>F/W 2R</td><td>.474</td><td>.486</td><td>−.012</td><td>+.001</td><td>보통</td></tr><tr><td>F/W 3R</td><td>.238</td><td>.391</td><td>−.153</td><td>−.012</td><td><strong>크게 불운 (약 −.14)</strong></td></tr><tr><td>26S 1R</td><td>.385</td><td>.441</td><td>−.056</td><td>−.049</td><td>보통</td></tr><tr><td>26S 2R (8월)</td><td>.500</td><td>.485</td><td>+.015</td><td>−.063</td><td>행운 (약 +.08)</td></tr><tr><td>26S 2R (9월)</td><td>.333</td><td>.493</td><td>−.160</td><td>−.075</td><td>불운 (소표본)</td></tr></tbody></table></div>
+<ul><li><p><strong>F/W 3R 부진(.222)은 운이야.</strong> EV 113.4, 하드히트 74%로 2R만큼 세게 쳤는데 BABIP만 .238이었어.</p></li><li><p>26S 전체는 실제 .408 vs 기대 .463으로 리그 평균 수준의 차이라 <strong>26S 성적이 실력 그대로</strong>라고 보면 돼. 26S 2R(8월)은 오히려 운이 도와서 .333을 쳤고, 삼진 28.6%가 진짜 신호였어.</p></li></ul>
+<h3 id="s2-9"><span class="n">2.9.</span>시즌·라운드별: 왜 잘했고 왜 못했나</h3>
+<p><strong>25 썸머 (.448, 홈런 1)</strong>: 컨택 위주. 삼진 6.9%로 맞히는 데 집중했고 장타는 많지 않았어.</p>
+<p><strong>F/W 1R (.348/.739)</strong>: 빠른 직구(136+) 상대 EV 84로 아직 힘이 실리지 않았어. 리그가 춘에게 낮은 공 55%, 2S 변화구 73%로 승부했고, 직구 비중은 43%뿐이었어.</p>
+<p><strong>F/W 2R (.571/1.429, 홈런 7)</strong>: 리그가 직구 비중을 72%로 올렸는데(평균 구속 124.7로 느린 직구 위주), 느린 직구 상대 EV 119.7로 다 받아쳤어. 초구 스윙을 34%로 줄이고 직구가 오는 걸 기다렸다가 친 라운드야.</p>
+<p><strong>F/W 3R (.222)</strong>: 리그가 존 투구를 34%로 줄이고 더 빠른 직구(130.5)를 섞었어. 춘도 존 밖 스윙을 48%로 줄여 대응했고, 타구 질은 오히려 최고(EV 113.4)였는데 BABIP .238로 불운했어.</p>
+<p><strong>26S 1R (.303/.667, 홈런 3)</strong>: 스윙 타입은 그대로(물리보정 3)였고 EV는 117.7로 커리어 최고. 그런데 <strong>발사각이 −2.2°로 떨어지고 존 안 스윙이 46%로 줄었어.</strong> 빠른 직구(136+)를 41구 상대했는데 헛스윙이 38%로 늘었고, 대신 맞으면 홈런(140 포심 반대쪽 홈런 3개)이었어. 수동적으로 기다리다가 강한 땅볼이 많아진 라운드야.</p>
+<p><strong>26S 2R 8월 (.333/.524, 삼진 28.6%)</strong>: 스윙 타입을 <strong>스윕(5)으로 바꾼 시점</strong>이야. 리그도 바깥 44%, 낮은 공 54%, 2S 변화구 64%로 춘을 바깥·낮게 공략했어. 춘은 존 밖 스윙 64%로 따라갔고 한가운데 스윙은 50%로 줄었어. 발사각은 −4.8°로 더 내려가 땅볼 67%. 타율은 BABIP 행운(.500)으로 유지됐지만 내용은 시즌 최저였어.</p>
+<p><strong>26S 2R 9월 (.333/.750)</strong>: 스윕 스윙에 적응하면서 발사각이 20.6°로 확 올라갔고 땅볼은 20%로 줄었어. 존 밖 스윙도 42%로 다시 줄였어. 12타석 소표본이지만 다음 시즌에 가장 기대되는 모습이야.</p>
+<p><strong>스윙 타입 비교 (26S)</strong>: 물리보정(3) 30타구 EV 116.6·발사각 −3.1° vs 스윕(5) 15타구 EV 110.5·발사각 2.9°. 스윕은 세기를 6 정도 잃는 대신 각도와 당김(−19° → −4°)을 얻었어. 춘처럼 땅볼이 문제인 타자에겐 맞는 방향이야.</p>
+<h2 id="s3"><span class="n">3.</span>투구 해체</h2>
+<h3 id="s3-1"><span class="n">3.1.</span>레퍼토리</h3>
+<div class="tw"><table class="st"><thead><tr><th>구종</th><th>비중</th><th>평균/최고 구속</th><th>리그 구속</th><th>피타율/피장타</th><th>헛스윙</th><th>리그 피타율/피장타</th></tr></thead><tbody><tr><td>포심</td><td>39.6%</td><td>134.4 / 140</td><td>135.5</td><td>.311/.631 (홈런 7)</td><td>23%</td><td>.331/.593</td></tr><tr><td>스플리터</td><td>18.3%</td><td>115.6 / 134</td><td>112.0</td><td>.356/.695</td><td>27%</td><td>.358/.551</td></tr><tr><td>스크류</td><td>15.6%</td><td>111.9 / 127</td><td>107.9</td><td>.237/.421</td><td>43%</td><td>.294/.465</td></tr><tr><td>싱커</td><td>7.6%</td><td>114.0 / 125</td><td>108.4</td><td>.444/1.111 (홈런 3)</td><td>21%</td><td>.363/.641</td></tr><tr><td>커터</td><td>5.4%</td><td>128.8 / 140</td><td>133.9</td><td>.154/.231</td><td>17%</td><td>.271/.452</td></tr><tr><td>패스트볼</td><td>5.3%</td><td>131.0 / 140</td><td>129.6</td><td>.125/.125</td><td>46%</td><td>.342/.559</td></tr><tr><td>커브</td><td>4.2%</td><td>113.4 / 127</td><td>108.4</td><td>.462/.692</td><td>54%</td><td>.294/.479</td></tr><tr><td>슬라이더</td><td>2.8%</td><td>118.2 / 127</td><td>110.4</td><td>.333/.333</td><td>21%</td><td>.334/.630</td></tr></tbody></table></div>
+<ul><li><p><strong>스크류가 최고 무기야.</strong> 리그보다 4km 빠르고 헛스윙 43%, 2S 결정구로 쓰면 피타율 .062·삼진 50%야.</p></li><li><p>포심 구속은 F/W 132.0 → 26S 1R 137.6 → 2R 135.2로 올라갔어. 그래도 포심 CSW(스트라이크+헛스윙 비율)는 27%로 리그(34%)보다 낮아. 직구로 헛스윙을 뺏는 투수는 아니야.</p></li><li><p>싱커는 비중은 작은데 피홈런이 3개(F/W 2, 26S 1). 존에 50% 들어가서 맞았어.</p></li><li><p>분석기 등급: 제구(실투 1%, 구석 투구 96%) 80, 무브먼트 65, 구위(기대 헛스윙) 30. <strong>공 하나하나는 정확한데 구위로는 못 이기는 투수</strong>라는 뜻이야.</p></li></ul>
+<h3 id="s3-2"><span class="n">3.2.</span>존 공략과 코스</h3>
+<div class="tw"><table class="st"><thead><tr><th>코스</th><th>F/W 피타율/피장타</th><th>26S 2R 피타율/피장타</th></tr></thead><tbody><tr><td>몸쪽</td><td>.279/.500</td><td>.212/.545</td></tr><tr><td>바깥쪽</td><td>.463/.927</td><td>.130/.304 (K 48%)</td></tr><tr><td>높게</td><td>.388/.716</td><td>.083/.208</td></tr><tr><td>낮게</td><td>.400/.650</td><td>.219/.562</td></tr></tbody></table></div>
+<ul><li><p>F/W엔 몸쪽이 좋았고 바깥이 크게 맞았어. 26S 2R엔 바깥에 스크류를 떨어뜨리면서 바깥이 최고의 코스가 됐어(삼진 48%).</p></li><li><p>존 투구율은 36% 안팎으로 리그(42%)보다 낮아. 존 밖으로 유인하는 투수야.</p></li></ul>
+<h3 id="s3-3"><span class="n">3.3.</span>카운트별 배합</h3>
+<div class="tw"><table class="st"><thead><tr><th>카운트 상황</th><th>직구/오프스피드/브레이킹 (%)</th><th>리그</th><th>피타율/피장타 (리그)</th></tr></thead><tbody><tr><td>초구</td><td>61 / 31 / 7</td><td>66 / 14 / 20</td><td>.375/.792 (.421/.728)</td></tr><tr><td>투수 유리</td><td>50 / 40 / 10</td><td>53 / 20 / 27</td><td>.245/.480 (.265/.445)</td></tr><tr><td>타자 유리</td><td>63 / 30 / 7</td><td>65 / 16 / 19</td><td>.379/.682 (.363/.641)</td></tr><tr><td>2스트라이크</td><td>53 / 41 / 6</td><td>52 / 22 / 26</td><td>.200/.344 (.201/.333)</td></tr></tbody></table></div>
+<ul><li><p>리그가 브레이킹볼(슬라이더·커브)을 20~27% 쓰는 자리를 춘은 오프스피드(스플리터·스크류)로 채워. 브레이킹은 7~10%뿐이야.</p></li><li><p>초구 스트라이크 비율 64.7%로 리그(72.3%)보다 낮아. 초구를 존 밖에 던지는 일이 많고, 그래서 1-0으로 시작하면 피장타 .657, 0-1로 시작하면 .432야.</p></li></ul>
+<h3 id="s3-4"><span class="n">3.4.</span>2스트라이크 결정구</h3>
+<div class="tw"><table class="st"><thead><tr><th>구종</th><th>2S 타석</th><th>삼진율</th><th>피타율</th></tr></thead><tbody><tr><td>스크류</td><td>18</td><td>50%</td><td>.062</td></tr><tr><td>포심</td><td>31</td><td>45%</td><td>.194</td></tr><tr><td>스플리터</td><td>18</td><td>39%</td><td>.222</td></tr><tr><td>싱커</td><td>8</td><td>50%</td><td>.286</td></tr></tbody></table></div>
+<p>2S에선 스크류가 압도적이야. 26S 2R 이후 2S 피타율은 .067(31타석), 삼진율 55%까지 갔어.</p>
+<h3 id="s3-5"><span class="n">3.5.</span>볼 배합 흐름</h3>
+<ul><li><p>직구 다음 직구: 피장타 .492, 변화구 다음 직구: .644. 변화구를 보여준 뒤 던지는 직구가 오히려 맞아.</p></li><li><p>변화구 다음 변화구: .382로 가장 좋아. 오프스피드를 연속으로 던질 때 강해.</p></li><li><p>같은 구종 연속은 27%로 리그 평균 수준.</p></li></ul>
+<h3 id="s3-6"><span class="n">3.6.</span>주자·체력·상대 타자 수준</h3>
+<ul><li><p><strong>주자 있을 때</strong>: F/W 피타율 .441/.881(홈런 5), 26S 1R .517/.931. 주자 없을 때보다 1할 이상 높아. 26S 2R엔 .222로 나아졌어.</p></li><li><p><strong>체력</strong>: 투구 수가 늘어도 구속(130.5 → 132.0)과 결과가 떨어지지 않아. 오히려 41구 이후 EV가 낮아졌어. 길게 던질 수 있는 투수야.</p></li><li><p><strong>상대 타자 수준</strong>: F/W엔 상위 타자 상대 .473/.964, 삼진 5.4%로 크게 맞았어(직구 71%). 26S엔 상위 타자 상대 .341/.610으로 나아졌어(직구 44%). 직구를 줄이니까 강타자 상대가 버틸 만해졌어.</p></li></ul>
+<h3 id="s3-7"><span class="n">3.7.</span>피홈런 내역</h3>
+<div class="tw"><table class="st"><thead><tr><th>시즌</th><th>피홈런</th><th>내용</th></tr></thead><tbody><tr><td>F/W</td><td>7</td><td>포심 4, 싱커 2, 스플리터 1. 포심 4개 중 2개가 0-0 초구</td></tr><tr><td>26S</td><td>7</td><td>포심 3, 스플리터 2, 스크류 1, 싱커 1. 26S 2R 이후 포심 3개 중 3개가 0-0 초구</td></tr></tbody></table></div>
+<p>14개 중 9개가 0-0 또는 0-1 카운트였고, 그중 6개가 0-0 초구야. 초구 존 안 포심이 가장 위험한 공이었어.</p>
+<h3 id="s3-8"><span class="n">3.8.</span>운</h3>
+<div class="tw"><table class="st"><thead><tr><th>기간</th><th>BABIP</th><th>기대 BABIP</th><th>리그 차이 대비</th><th>판정</th></tr></thead><tbody><tr><td>F/W 전체</td><td>.368</td><td>.426</td><td>−.058 vs −.028</td><td>약간 행운</td></tr><tr><td>26S 1R</td><td>.421</td><td>.496</td><td>−.075 vs −.049</td><td>보통</td></tr><tr><td>26S 2R (8월)</td><td>.135</td><td>.293</td><td>−.158 vs −.057</td><td><strong>크게 행운 (약 +.10)</strong></td></tr><tr><td>26S 2R (9월)</td><td>.125</td><td>.253</td><td>−.128 vs −.075</td><td>행운 (소표본)</td></tr></tbody></table></div>
+<p>26S 2R RA9 3.21에는 운이 꽤 섞였어. 다만 헛스윙(34%, 리그 32%)과 삼진율(25%)이 함께 올라간 건 진짜 변화라서, 실력도 분명히 나아졌어. 실제 수준은 RA9 4.5~5.5 정도로 보는 게 맞아.</p>
+<h3 id="s3-9"><span class="n">3.9.</span>시즌·라운드별: 왜 잘했고 왜 못했나</h3>
+<p><strong>F/W 1R (RA9 2.40)</strong>: 패스트볼 23%, 스플리터 20%, 싱커 19%, 포심 18%로 고르게 섞었고 존 투구율 31.8%로 유인 위주였어. 헛스윙 37%, 삼진 19.6%로 시즌 최고.</p>
+<p><strong>F/W 2R (11.91)</strong>: <strong>포심 비중이 53%로 치솟고 존 투구율도 46.7%로 올라갔어.</strong> 헛스윙 26%로 줄고 삼진 9.1%. 직구를 존에 많이 넣자 그대로 맞은 라운드야. Slaris의 F/W 2R(커터 22%)과 비슷한 실패야.</p>
+<p><strong>F/W 3R (9.28)</strong>: 포심은 31%로 줄였지만 커터 21%·싱커 10%를 더하면 직구 계열은 여전히 66%였고, 직구 계열 피장타율이 .676이었어. 오프스피드는 헛스윙 47%로 좋았는데 비중이 26%에 그쳤어. 피안타 BABIP는 기대보다 오히려 낮아서 운 탓도 아니었어.</p>
+<p><strong>26S 1R (7.04)</strong>: 포심 구속이 137.6으로 올랐고 포심을 몸쪽 75%, 높게 68%로 던졌어. 포심 자체는 .324/.500으로 괜찮았는데 <strong>스플리터가 EV 116.8, 하드히트 77%로 크게 맞았어.</strong> 초구 피타율 .667, 주자 있을 때 .517로 위기 관리가 무너졌어.</p>
+<p><strong>26S 2R (8월 3.21, 9월 5.40)</strong>: <strong>스크류를 22% → 34%로 늘리고 바깥에 떨어뜨렸어.</strong> 스크류 피타율 .053, 2S 삼진율 55%, 초구 스트라이크도 77%로 올랐어. 다만 초구 존 안 포심이 3번 담장을 넘었고(피홈런 6개/69타석), BABIP 행운도 컸어.</p>
+<h3 id="s3-10"><span class="n">3.10.</span>포지션·수비</h3>
+<p>춘은 주로 <strong>포수</strong>(원시 로그 1,613구)를 보고, <strong>1루</strong>(549구)도 겸했어. F/W 블루 샤크스에선 Kr_Luna와 배터리를 짰어.</p>
+<div class="tw"><table class="st"><thead><tr><th>포지션</th><th>처리 기회</th><th>아웃</th><th>OAA</th><th>리그 백분위</th></tr></thead><tbody><tr><td>1루 (F/W)</td><td>27</td><td>24</td><td>+2.4</td><td>78%</td></tr><tr><td>포수 (F/W)</td><td>8</td><td>8</td><td>+0.4</td><td>70%</td></tr></tbody></table></div>
+<p>190cm 장신 포수지만 1루 수비 범위는 리그 상위권이야. 포수 처리 기회는 표본이 작아서 참고만 해.</p>
+<h2 id="s4"><span class="n">4.</span>상대 수준·리그 공략법·다음 시즌 시나리오</h2>
+<h3 id="s4-1"><span class="n">4.1.</span>상대 투수 수준별 타격</h3>
+<div class="tw"><table class="st"><thead><tr><th>시즌</th><th>상위 1/3 투수</th><th>중간</th><th>하위 1/3</th></tr></thead><tbody><tr><td>F/W</td><td>.407/.852 · K 14%</td><td>.462/1.308 · 홈런 7</td><td>.409/.727 · K 4%</td></tr><tr><td>26S</td><td>.222/.444 · K 22%</td><td>.533/1.067</td><td>.375/.708 · K 25%</td></tr></tbody></table></div>
+<p>F/W엔 에이스 상대로도 장타율 .852였는데, 26S엔 상위 투수(siesta_aves, 쟈가리코, Azuner, 인생최패망자 등) 상대 .222로 떨어졌어. 하드히트는 69%로 여전했으니 세기 문제는 아니고, 삼진 22%와 땅볼이 결과를 깎았어. 18타석 소표본이라 방향만 보면 돼.</p>
+<h3 id="s4-2"><span class="n">4.2.</span>리그가 춘을 공략한 방법</h3>
+<div class="tw"><table class="st"><thead><tr><th>항목</th><th>F/W 춘</th><th>F/W 리그</th><th>26S 춘</th><th>26S 리그</th></tr></thead><tbody><tr><td>직구 비중</td><td>57%</td><td>62%</td><td>56%</td><td>58%</td></tr><tr><td>직구 평균 구속</td><td>127.3</td><td>131.8</td><td>133.7</td><td>133.0</td></tr><tr><td>존 투구</td><td>40%</td><td>42%</td><td>38%</td><td>42%</td></tr><tr><td>낮은 공 비율</td><td>46%</td><td>40%</td><td>49%</td><td>44%</td></tr><tr><td>2S 브레이킹</td><td>56%</td><td>45%</td><td>56%</td><td>50%</td></tr><tr><td>초구 직구</td><td>60%</td><td>66%</td><td>57%</td><td>65%</td></tr></tbody></table></div>
+<ul><li><p>리그는 춘에게 <strong>존을 피하고, 낮게, 2S엔 변화구</strong>로 승부했어. 직구를 피한다는 뜻이고, 그만큼 직구에 강하다는 걸 리그도 알고 있어.</p></li><li><p>F/W엔 느린 직구 위주였는데 26S엔 빠른 직구(136+) 비중이 22% → 32%로 늘었어.</p></li><li><p>26S 2R엔 바깥 44%, 낮은 공 54%, 2S 변화구 64%까지 올라갔어. 이게 26S 2R 삼진 28.6%의 직접 원인이야.</p></li></ul>
+<h3 id="s4-3"><span class="n">4.3.</span>다음 시즌 시나리오</h3>
+<p><strong>타격</strong></p>
+<ul><li><p>기본값: 26S 수준(wOBA .40~.42)이 실력대로의 바닥이고, F/W 3R 불운을 감안하면 상한은 .45 이상이야.</p></li><li><p>좋은 시나리오: 스윕 스윙 9월 모습(발사각 20°, 땅볼 20%)이 유지되면 EV 110~115에 뜬공이 붙어 F/W급 홈런 페이스로 돌아갈 수 있어.</p></li><li><p>나쁜 시나리오: 리그가 바깥·낮은 스크류 공략을 계속하는데 2S 추격이 그대로면 삼진 25% 이상, wOBA .37 안팎.</p></li></ul>
+<p><strong>투구</strong></p>
+<ul><li><p>기본값: RA9 5점대 중반. 스크류 중심 배합이 정착되면 4점대 진입 가능.</p></li><li><p>관건: 초구 존 안 포심을 줄이고, 주자 있을 때 피장타를 낮추는 것.</p></li></ul>
+<h2 id="s5"><span class="n">5.</span>강점·약점·보완 포인트</h2>
+<h3 id="h4">타격</h3>
+<p><strong>강점</strong></p>
+<ul><li><p>리그 최상위 파워(키 보정 EV +8), 하드히트 63%.</p></li><li><p>빠른 직구에 강함: 137+ 직구 .432/.973, 140 포심 반대쪽 홈런 3개.</p></li><li><p>밀어치는 장타: 바깥 공을 반대쪽으로 넘김.</p></li><li><p>0-1, 1-0처럼 짧은 카운트에서 압도적(.533~.565, 장타율 1.1 이상).</p></li><li><p>26S는 16경기 중 15경기 안타로 꾸준함.</p></li></ul>
+<p><strong>약점</strong></p>
+<ul><li><p>발사각 양극화: 라인드라이브 구간 타구가 적고, 26S 땅볼 52%.</p></li><li><p>스크류 상대 13타수 1안타, 헛스윙 41%.</p></li><li><p>2S 스윙률 87~100%, 2S 삼진 48%(26S), 4구 이상 타석 삼진 42%.</p></li><li><p>볼넷 0: 출루가 타율에만 의존.</p></li><li><p>동점 상황 삼진 24%.</p></li></ul>
+<p><strong>보완 포인트</strong></p>
+<ol><li><p>낮은 공·몸쪽 공은 2S 전엔 거르고, 높은 쪽·바깥 존에서 승부하기(발사각 확보).</p></li><li><p>2S에선 바깥으로 빠지는 스크류·스플리터를 버리는 선을 정하기. 2S 존 밖 스윙 84% → 65% 정도만 돼도 삼진이 크게 줄어.</p></li><li><p>스윕 스윙 9월 각도 유지. 26S 2R 8월처럼 존 밖을 쫓으면서 한가운데를 놓치는 패턴은 피하기.</p></li></ol>
+<h3 id="h5">투구</h3>
+<p><strong>강점</strong></p>
+<ul><li><p>제구 최상급(실투 1%), 볼넷 거의 없음(BB% 0.7%).</p></li><li><p>스크류: 헛스윙 43%, 2S 피타율 .062.</p></li><li><p>투구 수가 늘어도 구속·결과 유지.</p></li></ul>
+<p><strong>약점</strong></p>
+<ul><li><p>구위로 헛스윙을 못 뺏음(포심 CSW 27%, 리그 34%).</p></li><li><p>직구 비중이 올라가면 크게 맞음(F/W 2R 포심 53% → RA9 11.91).</p></li><li><p>초구 스트라이크 64.7%로 낮고, 초구 존 안 포심은 피홈런 위험.</p></li><li><p>주자 있을 때 피타율 급등(F/W .441, 26S 1R .517).</p></li></ul>
+<p><strong>보완 포인트</strong></p>
+<ol><li><p>포심 비중 40% 안팎 유지, 스크류 30% 이상. 26S 2R 배합이 정답에 가까워.</p></li><li><p>초구는 존 가장자리 포심이나 스크류로 시작하고, 한가운데로 몰리는 초구 포심 피하기.</p></li><li><p>주자 있을 때도 2S 결정구(스크류)를 아끼지 말고, 직구로 카운트 잡으러 들어가는 공 줄이기.</p></li></ol>
+<h2 id="h6">덤: Slaris와 비교</h2>
+<p>둘 다 190cm 투타겸업이고, 26 썸머에 스윙 타입을 3 → 5로 바꿨다는 공통점이 있어.</p>
+<div class="tw"><table class="st"><thead><tr><th>항목</th><th>_Chun</th><th>Slaris</th></tr></thead><tbody><tr><td>타격 스타일</td><td>밀어치는 장타 (반대쪽 56%)</td><td>당겨서 치는 장타</td></tr><tr><td>빠른 직구</td><td>늦어도 반대쪽 홈런 (140 포심 홈런 3)</td><td>F/W 강 → 26S 늦어지며 약해짐</td></tr><tr><td>26S 문제</td><td>발사각 하락, 2S 추격</td><td>빠른 직구 타이밍, 강한 땅볼</td></tr><tr><td>볼넷</td><td>0%</td><td>있음</td></tr><tr><td>투구 유형</td><td>구석 제구 + 스크류</td><td>몸쪽 맞혀 잡기</td></tr><tr><td>투구 실패 패턴</td><td>직구 비중↑ (F/W 2R 포심 53%)</td><td>직구 비중↑ (68%), F/W 2R 커터</td></tr></tbody></table></div>
+<p><strong>Slaris가 춘에게서 가져올 점</strong></p>
+<ul><li><p><strong>늦은 직구를 반대쪽으로 넘기는 각도.</strong> Slaris는 26S에 빠른 직구에 늦어지면서 당김각이 −20°까지 갔는데 결과가 나빴어. 춘은 같은 −20°에서도 발사각 25° 안팎을 만들어서 홈런으로 바꿨어. 늦을 땐 억지로 당기지 말고 반대쪽으로 띄우는 스윙이 대안이 될 수 있어.</p></li><li><p><strong>2S 결정구로서의 스크류.</strong> Slaris 투구 보완 포인트가 &#39;이른 카운트 변화구, 직구 비중 낮추기&#39;였는데, 춘의 26S 2R 배합(포심 43%, 스크류 34%)이 거의 그 답이야.</p></li><li><p><strong>초구를 보내고 0-1에서 치는 패턴.</strong> 춘은 초구 스윙 37%로 기다렸다가 0-1에서 .565/1.217을 쳤어.</p></li></ul>
+<p><strong>춘이 Slaris에게서 가져올 점</strong></p>
+<ul><li><p><strong>볼넷.</strong> 춘은 통산 볼넷 0개라 출루가 타율에만 걸려 있어. Slaris처럼 3볼 카운트까지 끌고 가는 타석이 생기면 슬럼프 때도 출루가 유지돼.</p></li><li><p><strong>몸쪽 직구로 카운트 잡기.</strong> Slaris는 몸쪽 깊은 공으로 약한 타구를 만드는 유형이고, 춘도 F/W엔 몸쪽(.279/.500)이 바깥(.463/.927)보다 훨씬 좋았어. 초구를 존 밖에 던지는 대신 몸쪽 가장자리 포심으로 스트라이크를 먼저 잡으면 초구 스트라이크 64.7%를 끌어올릴 수 있어.</p></li></ul>
+<h2 id="h7">참고와 한계</h2>
+<ul><li><p>결과(타율·홈런·RA9·순위)는 공식 기록, 과정 지표는 분석기 원시 로그야. 원시 로그는 공식보다 안타가 많게 잡혀서 원시 타율은 공식보다 높아.</p></li><li><p>26S 2R은 공식 기록 기준으로 8월(26SUM_R2)과 9월(시즌코드 빈칸)로 나눴어. 원시 로그의 라운드 구분(S2·S3)과 거의 같아.</p></li><li><p>라운드별 표본이 12~34타석이라 한 라운드 숫자는 방향만 보는 게 좋아.</p></li><li><p>수비(OAA)는 분석기 teamDefense 기준이고 F/W만 잡혀 있어. 26S 포수 수비는 계산하지 않았어.</p></li><li><p>키 보정 EV는 리그 회귀(1cm당 EV +0.47)로 구한 근사치야.</p></li></ul>
+
+<div class="clear"></div>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>

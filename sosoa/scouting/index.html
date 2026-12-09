@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소솨소솨/스카우팅 리포트 - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 선수 소솨소솨의 스카우팅 리포트 하위 문서. 타격과 투구를 지표 표와 함께 자세히 풀어 쓴 분석 문서다. 선수 위키의 하위 문서, 야구 분석 리포트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수 목록</a><a href="#" aria-current="page">소솨소솨</a></nav></div></div>
+<main class="sub">
+<p class="crumb">상위 문서: <a href="../">소솨소솨</a></p>
+<h1>소솨소솨/스카우팅 리포트</h1>
+<p class="meta">최근 수정: 2026-12-09 · 함께 보기: <a href="../breakdown/">소솨소솨/해체 분석</a></p>
+<div class="notice">20-80 등급으로 본 소솨소솨의 스카우팅 리포트. 풀은 25 F/W와 26 썸머 기준으로 타자 75명(60타석 이상), 투수 42명(상대 타자 100명 이상)이다. 50이 리그 평균이고 10점이 표준편차 하나다.</div>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#h1"> 결론</a></li><li><a href="#h2"> 데이터 기준</a></li><li><a href="#h3"> 통산 흐름 (공식 기록)</a></li><li><a href="#h4"> 타자 세부 지표와 20-80 등급</a><ol><li><a href="#h5"> 키 보정 타구 평가</a></li><li><a href="#h6"> 시즌별 변화</a></li><li><a href="#h7"> 공략법 (분석기 스카우팅 데이터, 표본 작음)</a></li></ol></li><li><a href="#h8"> 투수 메모</a></li><li><a href="#h9"> 유형과 비교 선수</a></li><li><a href="#h10"> 전망과 드래프트 가치</a></li></ol></nav>
+<h2 id="h1">결론</h2>
+<p>타자 40~45의 컨택형 코너 외야수다. 투수는 비상용이다. 결과는 리그 최하위권이지만(득점 가치 74명중 70위), 그중 상당 부분은 운이다. 실력은 결과보다 한 단계 위로 본다.</p>
+<ul><li>인플레이 타율이 리그 최하위다. 두 시즌 합계 .198로 75명 중 75위다(F/W .211, 26 썸머 .184). v2에서 인플레이 타율은 시즌 간 유지가 거의 없는 지표(0.18)라, 평균 쪽으로 올라올 가능성이 크다.</li><li>맞히는 능력은 상위권이다. 삼진율 9.4%(12위), 헛스윙률 22.2%(14위), 존 안 컨택 87.8%(11위) 다. F/W에는 삼진율 6.0%·존 안 컨택 93.2%로 리그 2~4위였다.</li><li>문제는 타구가 약하다는 것이다. 평균 EV 97.3(60위), 하드히트 30.0%(59위)다. 키를 감안해도 약하다. coder_·Yaksok~보다 큰 체격(F/W 175cm, 26 썸머 185cm)인데 키 보정 EV는 −4.0(75명중 59위)이다. 인플레이 타율이 낮은 것도 일부는 약한 타구 탓이라, 평균까지 다 올라오진 않을 것이다.</li><li>26 썸머에 장타가 생겼다. EV 94.2→100.8, 배럴+ 1.7%→9.6%, 홈런 1→3개다. 대신 체이스가 늘고 컨택은 조금 떨어졌다. 이 장타 증가는 키가 175cm에서 185cm로 커진 영향이 크다. 키 대비로는 오히려 F/W(−2.9)보다 나빠졌다(−5.1).</li></ul>
+<h2 id="h2">데이터 기준</h2>
+<ul><li>통산 흐름: 통산 기록 xlsx의 공식 경기 로그로 프리시즌·25 썸머·F/W·26 썸머를 다시 계산했다.</li><li>세부 지표와 등급: 스카우팅 리포트 v2와 같은 방식이다. 분석 파일(F/W+26 썸머 원시 로그)에서세부 지표를 직접 계산했고 결과는 공식 기록을 썼다. 비교 대상은 60타석 이상 타자 75명이다.</li><li>프리시즌은 5타석뿐이고 타격 메커니즘도 달라 참고로만 본다.</li><li>역할: F/W는 Purple Neon Apex(우승팀)의 좌익수·우익수, 26 썸머는 IQ(7승 9패)의 우익수 겸 투수였다.</li></ul>
+<h2 id="h3">통산 흐름 (공식 기록)</h2>
+<div class="tw"><table class="st"><thead><tr><th>시즌</th><th>타석</th><th>타율 / 출루율 / 장타율</th><th>홈런</th><th>삼진율</th><th>wOBA (리그)</th><th>순위 (30타석+)</th></tr></thead><tbody><tr><th>프리시즌 ※</th><td>5</td><td>.200 / .200 / .200</td><td>0</td><td>60.0%</td><td>.177 (.327)</td><td>표본 부족</td></tr><tr><th>25 썸머</th><td>33</td><td>.182 / .182 / .273</td><td>0</td><td>21.2%</td><td>.194 (.321)</td><td>44명 중 42위</td></tr><tr><th>F/W</th><td>67</td><td>.210 / .269 / .306</td><td>1</td><td>6.0%</td><td>.258 (.364)</td><td>69명 중 58위</td></tr><tr><th>26 썸머</th><td>60</td><td>.200 / .200 / .433</td><td>3</td><td>13.3%</td><td>.268 (.351)</td><td>85명 중 67위</td></tr><tr><th>통산</th><td>165</td><td>.200 / — / —</td><td>4</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p>※ 프리시즌은 참고용.</p>
+<div class="tw"><table class="st"><thead><tr><th>라운드</th><th>타석</th><th>타율 / 출루율 / 장타율</th><th>홈런</th></tr></thead><tbody><tr><th>F/W R1</th><td>17</td><td>.176 / .176 / .353</td><td>1</td></tr><tr><th>F/W R2</th><td>25</td><td>.182 / .280 / .182</td><td>0</td></tr><tr><th>F/W R3</th><td>25</td><td>.261 / .320 / .391</td><td>0</td></tr><tr><th>26 썸머 R1</th><td>29</td><td>.276 / .276 / .586</td><td>2</td></tr><tr><th>26 썸머 R2</th><td>15</td><td>.133 / .133 / .200</td><td>0</td></tr><tr><th>26 썸머 9월 경기</th><td>16</td><td>.125 / .125 / .375</td><td>1</td></tr></tbody></table></div>
+<p>세 시즌 모두 하위권이었고, 리그 평균 수준에 가까웠던 건 26 썸머 1라운드(29타석) 한 번이다.</p>
+<h2 id="h4">타자 세부 지표와 20-80 등급</h2>
+<p>F/W+26 썸머 합계, 60타석 이상 75명 대비. 등급은 v2와 같이 50 + 10 × 표준점수를 5 단위로 반올림했다.</p>
+<div class="tw"><table class="st"><thead><tr><th>지표</th><th>소솨소솨</th><th>리그 평균</th><th>순위</th><th>등급</th></tr></thead><tbody><tr><th>삼진율</th><td>9.4%</td><td>17.3%</td><td>12위</td><td>60</td></tr><tr><th>헛스윙률</th><td>22.2%</td><td>31.2%</td><td>14위</td><td>60</td></tr><tr><th>존 안 컨택</th><td>87.8%</td><td>75.7%</td><td>11위</td><td>60</td></tr><tr><th>체이스</th><td>52.9%</td><td>56.1%</td><td>28위</td><td>55</td></tr><tr><th>배럴+</th><td>5.5%</td><td>7.9%</td><td>48위</td><td>45</td></tr><tr><th>순장타율 (ISO)</th><td>.164</td><td>.227</td><td>50위</td><td>45</td></tr><tr><th>홈런/타석</th><td>3.1%</td><td>4.1%</td><td>42위</td><td>45</td></tr><tr><th>볼넷률</th><td>1.6%</td><td>2.3%</td><td>39위</td><td>45</td></tr><tr><th>평균 타구 속도 (EV)</th><td>97.3 km/h</td><td>101.8</td><td>60위</td><td>40</td></tr><tr><th>하드히트 (EV 110+)</th><td>30.0%</td><td>38.2%</td><td>59위</td><td>40</td></tr><tr><th>득점 가치 (RV/100타석)</th><td>−8.5</td><td>+1.7</td><td>74명 중 70위</td><td>35</td></tr><tr><th>인플레이 타율 (공식)</th><td>.198</td><td>.323</td><td>75위</td><td>(불운 비중 큼)</td></tr></tbody></table></div>
+<p>종합 타격 등급: 현재 35, 실력(과정 기준) 40~45 (키 보정 반영). 컨택은 60, 파워는 40~45다. 같은 유형의 타자들(아래 비교 선수)은 대부분 리그 평균 안팎의 결과를 냈다. 분석기 자체 등급도 타자 OFP 50(컨택 70, 삼진 회피 70, 파워 40)으로 결과보다 높게 본다.</p>
+<h3 id="h5">키 보정 타구 평가</h3>
+<p>이 게임은 키가 클수록 타구가 세다. 리그 전체 타구로 보면 키 1cm당 EV가 약 0.47 km/h 오른다(F/W 0.46, 26 썸머 0.48). 26 썸머 기준 기대 EV는 165cm 96.0, 175cm 100.8, 190cm 108.0이다. 키 보정 EV는 타구마다 실제 EV에서 그 키의 기대 EV를 뺀 평균이다.</p>
+<div class="tw"><table class="st"><thead><tr><th>항목</th><th>소솨소솨</th></tr></thead><tbody><tr><th>키</th><td>F/W 175cm, 26 썸머 185cm</td></tr><tr><th>평균 EV / 키 대비 기대 EV</th><td>97.3 / 101.3</td></tr><tr><th>키 보정 EV</th><td>−4.0 (75명 중 59위, 등급 40)</td></tr><tr><th>시즌별 키 보정 EV</th><td>F/W −2.9, 26 썸머 −5.1</td></tr><tr><th>비교: coder_ (164cm) / Yaksok~ (173cm)</th><td>+3.8 / −0.2</td></tr></tbody></table></div>
+<p>절대 EV는 세 선수가 비슷하지만(97~98), 소솨소솨는 가장 큰 키로 그 EV를 낸 것이라 키 대비로는 셈중 가장 약하다. 키 덕에 파워가 나와야 할 체격인데 나오지 않고 있다는 뜻이다. 인플레이 타율이 최하위인 것도 운만이 아니라 이 약한 타구가 일부 원인이다.</p>
+<h3 id="h6">시즌별 변화</h3>
+<div class="tw"><table class="st"><thead><tr><th>지표</th><th>F/W (68명 중)</th><th>26 썸머 (86명 중)</th></tr></thead><tbody><tr><th>평균 EV (리그 대비)</th><td>94.2 (−4.7), 52위</td><td>100.8 (−2.8), 60위</td></tr><tr><th>하드히트</th><td>27.6%, 46위</td><td>32.7%, 71위</td></tr><tr><th>배럴+</th><td>1.7%, 53위</td><td>9.6%, 44위</td></tr><tr><th>삼진율</th><td>6.0%, 4위</td><td>13.3%, 27위</td></tr><tr><th>헛스윙률</th><td>20.2%, 4위</td><td>24.0%, 30위</td></tr><tr><th>존 안 컨택</th><td>93.2%, 2위</td><td>83.3%, 25위</td></tr><tr><th>체이스</th><td>46.8%</td><td>60.5%</td></tr><tr><th>발사각 / 땅볼</th><td>0.1° / 58.6%</td><td>10.1° / 48.1%</td></tr><tr><th>인플레이 타율 (공식)</th><td>.211, 64위</td><td>.184, 79위</td></tr></tbody></table></div>
+<p>F/W는 리그 최상위 컨택으로 땅볼을 치는 타자였고, 26 썸머에는 발사각을 10° 올려 뜬공과 장타를 늘렸다. 두 방식 모두 인플레이 타율이 최하위권이었다. 타구가 약해서 방식을 바꿔도 안타가 덜 나온 것이다.</p>
+<h3 id="h7">공략법 (분석기 스카우팅 데이터, 표본 작음)</h3>
+<ul><li>바깥 변화구가 가장 확실하다. 타율 .111, 헛스윙 42%.</li><li>몸쪽은 헛스윙은 적지만 약한 타구가 난다. 높은 몸쪽 .154(EV 92), 중간 몸쪽 .000. 카운트를 잡는 공으로 쓰기 좋다.</li><li>2스트라이크 이후 존 밖 스윙이 74%로 급증한다(평소 53%).</li></ul>
+<h2 id="h8">투수 메모</h2>
+<p>통산 20⅔이닝(F/W 6이닝 RA9 9.00, 26 썸머 14⅔이닝 RA9 4.30)이라 등급은 매기지 않았다. 26 썸머 삼진율 10.9%·헛스윙률 18.3%는 45명 중 42위·44위다. 피홈런/타자가 6.6%로 많다. 분석기 투수 OFP도 35다. 로스터상 마지막 비상용 투수다.</p>
+<h2 id="h9">유형과 비교 선수</h2>
+<ul><li>타자 유형: 신중한 땅볼 컨택형(v2 군집에서 대표 선수로 꼽힘). v2에서 이 유형은 평균 RV +1.5로 리그 평균 수준이었다. 소솨소솨는 같은 유형 안에서 가장 결과가 나빴 편이다.</li><li>가장 비슷한 타자 (세부 지표 거리 순): alcohol500, 檸檬の残骸, coder_, shimenawa, 559：広 告.</li><li>coder_와 세부 지표는 비슷하지만 결과는 정반대다. coder_는 인플레이 타율 .446(2위), 소솨소솨는 .198(75위)이다. coder_는 발이 빠르고(도루 12개) 소솨소솨는 도루 1개라 차이의 일부는 주력일수 있다. 나머지는 운으로 본다.</li></ul>
+<h2 id="h10">전망과 드래프트 가치</h2>
+<ul><li>타격: 지금보다는 오른다. 인플레이 타율이 .270 정도로만 올라와도 타율은 .260대가 된다. 그래도 타구가 약해 리그 평균 아래에 머물 가능성이 크다. wOBA .310 안팎을 기대치로 본다.</li><li>수비는 좋다. F/W 우익수 OAA +1.2, 좌익수 +0.8로 코너 외야 처리율이 리그보다 7~12%p 높았다.</li></ul>
+<div class="clear"></div>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>
