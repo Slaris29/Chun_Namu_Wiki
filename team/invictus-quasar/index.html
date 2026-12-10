@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invictus Quasar - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 정규 리그 팀 Invictus Quasar(인빅터스 퀘이사)의 위키 문서. 개요, 시즌별 역사와 선수단, 역대 성적으로 구성된 팀 문서.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수</a><a href="../" aria-current="page">팀</a><a href="../../season/">시즌·대회</a><a href="#">Invictus Quasar</a></nav></div></div>
+<main>
+<p class="crumb"><a href="../../">대문</a> › <a href="../">팀</a> › 정규 리그</p>
+<h1>Invictus Quasar</h1>
+<p class="meta">WBD 위키 · 정규 리그 팀 문서 · 뼈대 문서 · 최근 수정 2026-12-09</p>
+<aside class="info" aria-label="문서 정보"><div class="ttl"><b>Invictus Quasar</b><small></small></div><div class="photo" style="aspect-ratio:1;background:#fff"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUEBAQEAwUEBAQGBQUGCA0ICAcHCBALDAkNExAUExIQEhIUFx0ZFBYcFhISGiMaHB4fISEhFBkkJyQgJh0gISD/2wBDAQUGBggHCA8ICA8gFRIVICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICD/wAARCAEIAQgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD7LooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiik3HzCu04Azu7fSgBaKKKACiiigAooooAKKKKACiiigAooooAKKKKACio/M/e7akp2AKKKKQBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAIWAxkgZOBmlprxxybd6Bth3LkdD606gAooooAKKKKACiiigDO8wf8JB9m3DP2fzMf8DrRrmvtB/4WN5WePsW39d1dLW1WPLy+ggooorEYUUUUAFFFFABRRRQBFLJKkkKxwNKrth2DAbBg8nPX049aloopgFFFFIAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA4fzx/wtHOeP9V/5DruK8z8//i4nmZ/5fdn/ALLXpld2Ljbk9EJBRRRXCMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopsjhInc9FBNAHkPnn/hI/tWf+Xzfn/tpXsFeI7jnzO+d39a9sjYPErjowBr1swjbkJQ6iiivJKCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACimu6Rrudwo9WOKpS61pMJxJqNuD6CQE/kKpRctkBforK/4SDTD/qnmm/65QO39KP7aBGY9L1F/pbkfzIqvZT7AatVNTk8rSLyTONsLn/x01SbWLrHyaHfH/e2L/wCzVRv7zUL6wns/7GuYxOhTd5sZIz7ZoUbSV7feh2ueaY+THtivZtMk83SLOTOd0KH/AMdFeef8Iref8+V7/wB9Rf411FjeahY2MFn/AGNcyCFAm7zY8nHtmu/GVoVkuRrTzQKJ01FY66xdY+fQ74f7pRv/AGan/wBtgDMml6in/buT/ImuBU5PYRq0Vlf8JBpg/wBa80J/6awOv9Kmi1rSZjiPUbcn0MgB/Wh05rowL9FNR0kXcjhh6qc06swCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooqlqGoLZCONImuLqY4ihTqx7nPYDuaaTk7IC4SFBLEADkk1mSa7ZmQxWay38o4K2y7gPq33R+dRrpMt6RLrU/2g9RbRkrCn4dW+p/KtRVhtoMKqQxIM4ACqo/pVvkjvr+QGb5mv3P3ILWwQ95GMr/kMD9aRtMnZS9/rV0yjqIysK/pz+tU21rUNUmaDQLZTEpw15Nwg/3R3/zxTk8MJcMJdZv7jUJOu0ttQfQCuD69OpphoXXfZfe7t/I6vYKH8WVvLd/8D5lWeXwdZv8AvWiupR2Jadj+eaki1qPH/Eq8NXMi9mEIiWtXytI0hVWO3ihY/dWNMu30xyad9o1Kf/j3s0gX+9cNz/3yP8awnVxMnyzq69oq7+93/FItKkldQv5t2/L/ADM77b4pm5i0e2twf+e02f5Ux4/Fsg+a8sIB/sxs2PzrUNpfOMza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" alt="Invictus Quasar 로고" style="object-fit:contain"></div><table><tr><th>구분</th><td>정규 리그</td></tr><tr><th>한글 이름</th><td>인빅터스 퀘이사</td></tr><tr><th>감독</th><td><a href="../../player/nunkkot/">눈꽃</a></td></tr><tr><th>참가</th><td><a href="../../season/26-summer/">26 썸머</a></td></tr></table></aside>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#s1">1. 개요</a></li><li><a href="#s2">2. 역사</a></li><li><a href="#s3">3. 역대 성적</a></li><li><a href="#s4">4. 선수단</a></li><li><a href="#s5">5. 여담</a></li><li><a href="#s6">6. 관련 문서</a></li></ol></nav>
+<h2 id="s1"><span class="n">1.</span>개요</h2><p><a href="../../season/26-summer/">26 썸머</a>에 참가한 팀. 감독은 눈꽃. 줄여서 Invictus Quasar.</p>
+<h2 id="s2"><span class="n">2.</span>역사</h2>
+<h3 id="s2-1"><span class="n">2.1.</span>26 썸머</h3>
+<p>감독 <a href="../../player/nunkkot/">눈꽃</a>. 정규시즌 공동 5위 (7승 9패), 포스트시즌 진출 실패.</p>
+<div class="tw"><table class="st"><caption>선수단 (시즌 중 이 팀에서 뛴 기록이 있는 선수)</caption><thead><tr><th>선수</th><th>타수</th><th>타율</th><th>홈런</th><th>이닝</th><th>승</th></tr></thead><tbody><tr><th><a href="../../player/coder/">coder_</a></th><td>58</td><td>.362</td><td>0</td><td>-</td><td>-</td></tr><tr><th><a href="../../player/nunkkot/">눈꽃</a> (감독)</th><td>54</td><td>.296</td><td>3</td><td>39.0</td><td>2</td></tr><tr><th><a href="../../player/sosoa/">소솨소솨</a></th><td>60</td><td>.200</td><td>3</td><td>14.2</td><td>0</td></tr><tr><th>559：広告</th><td>25</td><td>.160</td><td>0</td><td>23.0</td><td>2</td></tr><tr><th>Amellaid</th><td>45</td><td>.267</td><td>0</td><td>-</td><td>-</td></tr><tr><th>Azuner</th><td>49</td><td>.184</td><td>2</td><td>29.0</td><td>2</td></tr><tr><th>SFIDA</th><td>38</td><td>.342</td><td>2</td><td>21.2</td><td>1</td></tr><tr><th>Yes_Man_</th><td>5</td><td>.400</td><td>1</td><td>-</td><td>-</td></tr><tr><th>YukihiroD</th><td>53</td><td>.208</td><td>0</td><td>-</td><td>-</td></tr><tr><th>あいくんだよー『아이 군』</th><td>3</td><td>.667</td><td>0</td><td>2.0</td><td>0</td></tr><tr><th>きりん SR</th><td>18</td><td>.278</td><td>0</td><td>6.0</td><td>0</td></tr><tr><th>柴山犬吉</th><td>48</td><td>.292</td><td>2</td><td>-</td><td>-</td></tr><tr><th>甲斐野柊太</th><td>45</td><td>.267</td><td>3</td><td>-</td><td>-</td></tr><tr><th>레이나2</th><td>31</td><td>.290</td><td>1</td><td>-</td><td>-</td></tr></tbody></table></div>
+<h4>전력 분석</h4><p><b>눈꽃 한 명에게 기댄 마운드와 장타 없는 타선.</b> 7승 9패다. 눈꽃과 Azuner 두 투수의 RA9은 2.65로 리그 2위인데 나머지 투수는 6.82이다. 타선은 wRC+ 86으로 8위이고 홈런은 17개다.</p><p>타자 12명, 5이닝 이상 투수 6명. 감독 눈꽃이 투수·포수·3루를 겸했고 Azuner, SFIDA, 559：広告, 소솨소솨가 겸업이다. coder_(유격), 柴山犬吉(2루), Amellaid(중견)가 센터라인이다.</p><p><b>강점</b></p><ul><li>눈꽃은 39이닝 RA9 2.08에 선발 4번이 모두 퀄리티스타트다. 헛스윙률은 17.3%로 낮아서 삼진이 아니라 약한 타구로 잡는 투수다. Azuner는 29이닝 RA9 3.41이다.</li><li>coder_가 타율 .362, 9도루, wRC+ 140이고 SFIDA가 156이다. 팀 도루 22개는 3위다.</li><li>2루 수비가 +9.0(柴山犬吉 +5.5)이다.</li></ul><p><b>약점</b></p><ul><li>상위 타자 3명의 합계 기여가 +7.9점으로 리그에서 가장 작다. 타선을 끌어갈 장타자가 없었다. 강타 비율 18.6%는 최하위다.</li><li>소솨소솨(wRC+ 44), YukihiroD(21), Azuner(34)가 주전으로 150타석 넘게 썼다.</li><li>3~4선발이 약했다. 559：広告 23이닝 RA9 6.65, SFIDA 21.2이닝 6.23이고 팀 피홈런은 27개다.</li></ul><p><b>순위가 이렇게 나온 이유</b></p><p>눈꽃이 나온 날은 이기고 나머지 날은 점수가 모자랐다. 같은 7승 9패인 <a href="../spica-speakis/">Spica Speakis</a>와 <a href="../keroberus/">Keroberus</a>에게는 각각 2전 전승이었지만 <a href="../royal-bucks/">Royal Bucks</a>, <a href="../killer-whales/">Killer Whales</a>, <a href="../altair-titans/">Altair Titans</a>에게 각각 2전 전패였다. 세 팀의 성적이 같아 상대 전적과 득실차 순서로 Invictus Quasar, Keroberus, Spica Speakis를 배치했다.</p><p class="meta">분석기 원시 로그와 공식 기록을 합쳐 계산한 수치다. RA9은 9이닝당 실점, wRC+는 리그 평균을 100으로 둔 타격 생산성, OAA는 평균 대비 수비 기여.</p>
+<div class="todo"><b>채워 주세요</b>시즌 이야기, 주요 경기</div>
+<h2 id="s3"><span class="n">3.</span>역대 성적</h2>
+<div class="tw"><table class="st"><thead><tr><th>시즌·대회</th><th>감독</th><th>정규시즌</th><th>포스트시즌</th></tr></thead><tbody><tr><th><a href="../../season/26-summer/">26 썸머</a></th><td><a href="../../player/nunkkot/">눈꽃</a></td><td>공동 5위 (7승 9패)</td><td>진출 실패</td></tr></tbody></table></div>
+<h2 id="s4"><span class="n">4.</span>선수단</h2>
+<p>이 위키에 문서가 있는 선수: <a href="../../player/coder/">coder_</a>, <a href="../../player/nunkkot/">눈꽃</a>, <a href="../../player/sosoa/">소솨소솨</a>. 시즌별 명단은 역사 문단 참고.</p>
+<h2 id="s5"><span class="n">5.</span>여담</h2><div class="todo"><b>채워 주세요</b>팀 이름과 로고의 유래, 에피소드</div>
+<h2 id="s6"><span class="n">6.</span>관련 문서</h2><ul><li><a href="../">팀 목록</a></li><li><a href="../../season/26-summer/">26 썸머</a></li></ul>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>

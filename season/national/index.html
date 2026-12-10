@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국가대표전 - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 국가대표전 문서. 참가 팀과 순위, 드래프트, 포스트시즌, 개인 기록 순위, 수상 내역을 정리한 시즌·대회 문서.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수</a><a href="../../team/">팀</a><a href="../" aria-current="page">시즌·대회</a><a href="#">국가대표전</a></nav></div></div>
+<main>
+<p class="crumb"><a href="../../">대문</a> › <a href="../">시즌·대회</a> › 국가대표</p>
+<h1>국가대표전</h1>
+<p class="meta">WBD 위키 · 국가대표 문서 · 뼈대 문서 · 최근 수정 2026-12-09</p>
+<aside class="info" aria-label="문서 정보"><div class="ttl"><b>국가대표전</b><small></small></div><table><tr><th>구분</th><td>국가대표</td></tr><tr><th>대회</th><td>1회 한일전, 2회 한일전, 3회 한일전, 2026 TRI-Nations</td></tr><tr><th>참가국</th><td>한국, 일본, 미국(TRI-Nations)</td></tr></table></aside>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#s1">1. 개요</a></li><li><a href="#s2">2. 경기 결과</a></li><li><a href="#s3">3. 한국 대표팀</a></li><li><a href="#s4">4. 여담</a></li><li><a href="#s5">5. 관련 문서</a></li></ol></nav>
+<h2 id="s1"><span class="n">1.</span>개요</h2><p>한국과 일본 대표팀이 맞붙는 한일전(1~3회)과 한국, 일본, 미국이 참가한 2026 TRI-Nations를 묶은 문서. 한국과 일본은 주전 위주의 A팀과 신예 위주의 B팀을 따로 내보내기도 한다.</p>
+<h2 id="s2"><span class="n">2.</span>경기 결과</h2><div class="tw"><table class="st"><caption>기록지가 남아 있는 경기. 3회 한일전 점수는 분석기 기록 기준</caption><thead><tr><th>날짜</th><th>대회</th><th>경기</th><th>결과</th></tr></thead><tbody><tr><th>2025-04-25</th><td>1회 한일전</td><td>1회 한일전</td><td>한국 5 : 4 일본</td></tr><tr><th>2025-06-20</th><td>2회 한일전</td><td>2회 한일전 1차전</td><td>한국 2 : 4 일본</td></tr><tr><th>2025-06-21</th><td>2회 한일전</td><td>2회 한일전 2차전</td><td>일본 2 : 3 한국</td></tr><tr><th>2025-06-22</th><td>2회 한일전</td><td>2회 한일전 3차전</td><td>일본 4 : 7 한국</td></tr><tr><th>2025-10-10</th><td>3회 한일전</td><td>3회 한일전 1차전</td><td>일본 2 : 3 한국</td></tr><tr><th>2025-10-11</th><td>3회 한일전</td><td>3회 한일전 2차전</td><td>한국 7 : 1 일본</td></tr><tr><th>2025-10-12</th><td>3회 한일전</td><td>3회 한일전 3차전</td><td>일본 2 : 5 한국</td></tr><tr><th>2026-03-10</th><td>TRI-Nations</td><td>TRI-Nations Match 1</td><td>일본 B팀 13 : 1 한국 B팀</td></tr><tr><th>2026-03-20</th><td>TRI-Nations</td><td>TRI-Nations Match 2</td><td>한국 B팀 7 : 11 일본 B팀</td></tr><tr><th>2026-03-21</th><td>TRI-Nations</td><td>TRI-Nations Match 3</td><td>일본 B팀 18 : 9 미국</td></tr><tr><th>2026-03-22</th><td>TRI-Nations</td><td>TRI-Nations Match 4</td><td>일본 6 : 7 한국</td></tr></tbody></table></div>
+<h2 id="s3"><span class="n">3.</span>한국 대표팀</h2><p>이 위키에 문서가 있는 선수 가운데 국가대표전 출전 기록이 있는 선수: <a href="../../player/chun/">_Chun</a>, <a href="../../player/slaris/">Slaris</a>, <a href="../../player/mangja/">인생최패망자</a>, <a href="../../player/yaksok/">Yaksok~</a>, <a href="../../player/encounter-v/">encounter v</a>, <a href="../../player/nunkkot/">눈꽃</a>, <a href="../../player/rahui/">-라후이-</a>, <a href="../../player/luna/">Kr_Luna</a>, <a href="../../player/sabo/">Sabo_10</a>, <a href="../../player/sosoa/">소솨소솨</a>, <a href="../../player/aoinu/">あおいぬ</a>, <a href="../../player/coder/">coder_</a>, <a href="../../player/chunsik/">Chunsik03</a>, <a href="../../player/achimttang/">아침땅_</a>, <a href="../../player/pugeuk/">Pugeuk</a>, <a href="../../player/kkingkkang/">낑깡__</a>, <a href="../../player/inu/">_이누_</a>, <a href="../../player/kero/">ke ro</a>.</p><div class="todo"><b>채워 주세요</b>기수별 명단, 감독</div>
+<h2 id="s4"><span class="n">4.</span>여담</h2><div class="todo"><b>채워 주세요</b>대회별 이야기</div>
+<h2 id="s5"><span class="n">5.</span>관련 문서</h2><ul><li><a href="../">시즌·대회 목록</a></li></ul>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>

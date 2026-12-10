@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Highway Stars - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 정규 리그 팀 Highway Stars(하이웨이 스타즈)의 위키 문서. 개요, 시즌별 역사와 선수단, 역대 성적으로 구성된 팀 문서.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../">대문</a><a href="../../#players">선수</a><a href="../" aria-current="page">팀</a><a href="../../season/">시즌·대회</a><a href="#">Highway Stars</a></nav></div></div>
+<main>
+<p class="crumb"><a href="../../">대문</a> › <a href="../">팀</a> › 정규 리그</p>
+<h1>Highway Stars</h1>
+<p class="meta">WBD 위키 · 정규 리그 팀 문서 · 뼈대 문서 · 최근 수정 2026-12-09</p>
+<aside class="info" aria-label="문서 정보"><div class="ttl"><b>Highway Stars</b><small></small></div><div class="photo" style="aspect-ratio:1;background:#fff"><img src="data:image/jpeg;base64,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" alt="Highway Stars 로고" style="object-fit:contain"></div><table><tr><th>구분</th><td>정규 리그</td></tr><tr><th>한글 이름</th><td>하이웨이 스타즈</td></tr><tr><th>감독</th><td>濃いめのラー油</td></tr><tr><th>참가</th><td><a href="../../season/26-summer/">26 썸머</a></td></tr></table></aside>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#s1">1. 개요</a></li><li><a href="#s2">2. 역사</a></li><li><a href="#s3">3. 역대 성적</a></li><li><a href="#s4">4. 선수단</a></li><li><a href="#s5">5. 여담</a></li><li><a href="#s6">6. 관련 문서</a></li></ol></nav>
+<h2 id="s1"><span class="n">1.</span>개요</h2><p><a href="../../season/26-summer/">26 썸머</a> 정규시즌 4위 팀. 감독은 濃いめのラー油. 줄여서 Highway Stars.</p>
+<h2 id="s2"><span class="n">2.</span>역사</h2>
+<h3 id="s2-1"><span class="n">2.1.</span>26 썸머</h3>
+<p>감독 濃いめのラー油. 정규시즌 4위 (8승 8패), 포스트시즌 와일드카드 탈락 (<a href="../stella-knights/">Stella Knights</a>에 2대 3).</p>
+<div class="tw"><table class="st"><caption>포스트시즌 경기</caption><thead><tr><th>날짜</th><th>경기</th><th>상대</th><th>결과</th></tr></thead><tbody><tr><th>2026-10-02</th><td><a href="../../season/26-summer/">26 썸머</a> 와일드카드</td><td><a href="../stella-knights/">Stella Knights</a></td><td>패 2:3</td></tr></tbody></table></div>
+<div class="tw"><table class="st"><caption>선수단 (시즌 중 이 팀에서 뛴 기록이 있는 선수)</caption><thead><tr><th>선수</th><th>타수</th><th>타율</th><th>홈런</th><th>이닝</th><th>승</th></tr></thead><tbody><tr><th><a href="../../player/akasata/">_AKASATA_</a></th><td>7</td><td>.286</td><td>0</td><td>15.1</td><td>1</td></tr><tr><th><a href="../../player/sabo/">Sabo_10</a></th><td>55</td><td>.345</td><td>3</td><td>10.0</td><td>1</td></tr><tr><th>_앰프_</th><td>16</td><td>.188</td><td>0</td><td>-</td><td>-</td></tr><tr><th>Dοpi</th><td>49</td><td>.163</td><td>3</td><td>8.1</td><td>0</td></tr><tr><th>Fresh825</th><td>39</td><td>.256</td><td>4</td><td>13.1</td><td>3</td></tr><tr><th>kotatu_yowai</th><td>11</td><td>.455</td><td>4</td><td>3.0</td><td>0</td></tr><tr><th>Megu3568</th><td>53</td><td>.340</td><td>4</td><td>11.0</td><td>0</td></tr><tr><th>Muna_328</th><td>59</td><td>.322</td><td>4</td><td>29.1</td><td>2</td></tr><tr><th>schmoneymikey</th><td>59</td><td>.373</td><td>4</td><td>-</td><td>-</td></tr><tr><th>うよすま</th><td>55</td><td>.218</td><td>2</td><td>2.0</td><td>0</td></tr><tr><th>かめかめん</th><td>16</td><td>.188</td><td>0</td><td>-</td><td>-</td></tr><tr><th>しろくま。</th><td>13</td><td>.538</td><td>2</td><td>14.1</td><td>1</td></tr><tr><th>濃いめのラー油 (감독)</th><td>26</td><td>.231</td><td>0</td><td>3.0</td><td>0</td></tr><tr><th>하루（Haru）</th><td>48</td><td>.188</td><td>3</td><td>21.0</td><td>0</td></tr></tbody></table></div>
+<h4>전력 분석</h4><p><b>가장 많이 치고 가장 많이 맞은 팀.</b> 8승 8패다. 홈런 33개와 도루 36개가 모두 리그 1위인데 피홈런 35개도 리그 최다다. 1라운드 2승 6패에서 2라운드 6승 2패로 완전히 다른 팀이 됐다.</p><p>10타석 이상 타자 13명, 3이닝 이상 투수 11명. 겸업 투수가 차지한 타석 비중이 23%로 리그에서 가장 낮다. 타자와 투수가 비교적 나뉘어 있고 확실한 겸업 스타가 없는 구성이다. Megu3568(포수), schmoneymikey(유격), うよすま(중견)이 센터라인이다.</p><p><b>강점</b></p><ul><li>Megu3568(출루율 .470, 8도루, wRC+ 172), schmoneymikey(8도루, 168, 유격 수비 +4.2), Sabo_10(146), Muna_328(126)이 타선을 이끌었다. 팀 wRC+ 114는 2위다.</li><li>뛰는 야구를 했다. 도루 36개는 2위 <a href="../keroberus/">Keroberus</a>(24개)보다 12개 많다.</li><li>수비 +11.4(중견수 うよすま +5.6)로 상위권이다.</li><li>Muna_328이 29.1이닝 RA9 3.68로 버텼고 2라운드에는 RA9 1.4였다.</li></ul><p><b>약점</b></p><ul><li>투수진 RA9 5.92는 <a href="../altair-titans/">Altair Titans</a>와 함께 최하다. 이닝 상위 2명의 RA9도 5.01로 가장 나쁘다.</li><li>존 투구율 47.3%, 한가운데 실투율 8.5%로 존 안에 몰렸고 피강타 비율 25.8%가 리그 최악이다.</li><li>1라운드에 Dοpi가 8.1이닝 16실점(RA9 17.28), 하루가 RA9 5.8로 무너졌다. 1라운드 8경기 55실점이다.</li></ul><p><b>순위가 이렇게 나온 이유</b></p><p>2라운드에 _AKASATA_(182구, RA9 3.3)가 선발진에 들어오고 Muna_328과 Fresh825가 안정되면서 실점이 55점에서 31점으로 줄었다. 같은 기간 타선은 홈런을 8개에서 25개로 늘렸다. 2라운드만 보면 6승 2패로 리그 1위 성적이지만 1라운드의 2승 6패를 지우지 못했다.</p><p class="meta">분석기 원시 로그와 공식 기록을 합쳐 계산한 수치다. RA9은 9이닝당 실점, wRC+는 리그 평균을 100으로 둔 타격 생산성, OAA는 평균 대비 수비 기여.</p>
+<div class="todo"><b>채워 주세요</b>시즌 이야기, 주요 경기</div>
+<h2 id="s3"><span class="n">3.</span>역대 성적</h2>
+<div class="tw"><table class="st"><thead><tr><th>시즌·대회</th><th>감독</th><th>정규시즌</th><th>포스트시즌</th></tr></thead><tbody><tr><th><a href="../../season/26-summer/">26 썸머</a></th><td>濃いめのラー油</td><td>4위 (8승 8패)</td><td>와일드카드 탈락 (<a href="../stella-knights/">Stella Knights</a>에 2대 3)</td></tr></tbody></table></div>
+<h2 id="s4"><span class="n">4.</span>선수단</h2>
+<p>이 위키에 문서가 있는 선수: <a href="../../player/akasata/">_AKASATA_</a>, <a href="../../player/sabo/">Sabo_10</a>. 시즌별 명단은 역사 문단 참고.</p>
+<h2 id="s5"><span class="n">5.</span>여담</h2><div class="todo"><b>채워 주세요</b>팀 이름과 로고의 유래, 에피소드</div>
+<h2 id="s6"><span class="n">6.</span>관련 문서</h2><ul><li><a href="../">팀 목록</a></li><li><a href="../../season/26-summer/">26 썸머</a></li></ul>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>
