@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>_송글_/해체 분석 - WBD 위키</title>
+<meta name="claude:search" content="WBD 리그 선수 _송글_의 해체 분석 하위 문서. 타격과 투구를 지표 표와 함께 자세히 풀어 쓴 분석 문서다. 선수 위키의 하위 문서, 야구 분석 리포트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 레이아웃: 한 단 본문(최대 860px) + 오른쪽에 뜨는 프로필 상자, 좁은 화면에선 상자가 위로 쌓임 */
+  --bg:#eef1f5; --paper:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --soft:#e9f0f9; --todo:#b4541a; --todo-bg:#fff6ee;
+  --display:"Black Han Sans","Noto Sans KR",sans-serif;
+  --body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+    --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161d; --paper:#1a202a; --ink:#e4e9f1; --sub:#9aa6b8; --line:#313a49;
+  --accent:#6ea8ea; --accent-ink:#0f1620; --soft:#222c3a; --todo:#f0a36a; --todo-bg:#2b2219;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.75}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--accent);color:var(--accent-ink);padding:10px 16px}
+.top div{max-width:860px;margin:0 auto;font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top span{font-family:var(--body);font-size:12.5px;opacity:.85;margin-left:10px}
+main{max-width:860px;margin:18px auto 48px;background:var(--paper);border:1px solid var(--line);padding:26px 28px 34px}
+@media (max-width:600px){main{margin:0;border-left:0;border-right:0;padding:20px 16px 28px}}
+h1{font-size:34px;line-height:1.25;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.meta{color:var(--sub);font-size:13px;margin:0 0 14px}
+.cats{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--sub);margin-bottom:18px}
+.cats b{color:var(--ink);font-weight:500}
+h2{font-size:23px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);font-weight:700;text-wrap:balance}
+h3{font-size:18px;margin:24px 0 8px;font-weight:700}
+h2 .n,h3 .n{color:var(--accent);margin-right:8px;font-weight:700}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:4px}
+s{color:var(--sub)}
+sup a{font-size:11.5px;padding:0 1px}
+.info{float:right;width:300px;margin:0 0 16px 24px;border:2px solid var(--accent);font-size:13.5px;line-height:1.55;background:var(--paper)}
+@media (max-width:720px){.info{float:none;width:100%;margin:0 0 18px}}
+.info .ttl{background:var(--accent);color:var(--accent-ink);text-align:center;padding:9px 8px}
+.info .ttl b{display:block;font-size:19px}
+.info .ttl small{font-size:12px;opacity:.9}
+.photo{aspect-ratio:4/3;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--sub);font-size:12.5px;border-bottom:1px solid var(--line)}
+.photo svg{width:76px;height:76px}
+.info table{width:100%;border-collapse:collapse}
+.info th,.info td{border-top:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+.info th{width:86px;background:var(--soft);font-weight:700;text-align:center}
+.toc{display:inline-block;border:1px solid var(--line);padding:12px 22px 12px 16px;margin:6px 0 10px;font-size:14px;line-height:1.7;background:var(--paper)}
+.toc b{display:block;font-size:15px;margin-bottom:4px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc ol ol{padding-left:18px}
+.tw{overflow-x:auto;margin:0 0 14px}
+table.st{border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:100%}
+.st th,.st td{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.st thead th{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.st tbody th{background:var(--soft);font-weight:500}
+.st tr.sum td,.st tr.sum th{font-weight:700;background:var(--soft)}
+.st caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 6px}
+.todo{border:1.5px dashed var(--todo);background:var(--todo-bg);color:var(--todo);padding:8px 12px;font-size:13.5px;margin:0 0 12px}
+.todo b{margin-right:6px}
+.t{color:var(--todo);font-weight:500}
+.quote{border-left:4px solid var(--accent);background:var(--soft);padding:10px 14px;margin:0 0 14px}
+details{border:1px solid var(--line);margin:0 0 14px}
+summary{cursor:pointer;padding:7px 12px;background:var(--soft);font-weight:500;font-size:14px}
+details .tw{margin:0;padding:10px}
+.fn{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:36px;padding-top:12px}
+.fn ol{padding-left:0;margin:0;list-style:none}
+.fn li{margin-bottom:3px;padding:2px 6px;border-radius:3px;scroll-margin-top:70px}
+.fn .fb{font-weight:700;margin-right:4px}
+.fn li:target{background:var(--soft);outline:2px solid var(--accent);color:var(--ink)}
+a.fr{scroll-margin-top:90px}
+a.fr:target{background:var(--soft);outline:2px solid var(--accent);border-radius:2px}
+#fntip{position:absolute;z-index:50;max-width:min(340px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:8px 10px;font-size:13px;line-height:1.55;border-radius:4px;display:none}
+#fntip b{color:var(--accent);margin-right:4px}
+.clear{clear:both}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+.gal figure{margin:0;width:132px;border:1px solid var(--line);background:var(--soft)}
+.gal img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.gal figcaption{font-size:12px;text-align:center;padding:4px 4px 5px;line-height:1.4;color:var(--sub)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500}
+.shot{margin:0 0 14px;border:1px solid var(--line);overflow-x:auto;background:#fff}
+.shot img{display:block;max-width:100%;min-width:640px}
+.shot figcaption{font-size:12.5px;color:var(--sub);padding:5px 10px;background:var(--paper);border-top:1px solid var(--line)}
+figure.shot{padding:0}
+.duo{max-width:440px;float:right;margin:0 0 12px 16px;clear:right}
+.duo div{display:flex}
+.duo img{min-width:0;width:50%;aspect-ratio:1;object-fit:cover}
+@media(max-width:640px){.duo{float:none;margin-left:0}}
+
+.top div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.top a{color:var(--accent-ink)}
+.top .brand{font-family:var(--display);font-size:18px;letter-spacing:.02em}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-family:var(--body);font-size:13.5px}
+.top nav a{opacity:.85;padding:1px 0;border-bottom:2px solid transparent}
+.top nav a[aria-current="page"]{opacity:1;border-bottom-color:var(--accent-ink);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0 0 16px}
+.card{display:flex;gap:12px;border:1px solid var(--line);padding:12px;color:var(--ink);background:var(--paper)}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card .av{width:72px;height:72px;flex:none;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--sub);overflow:hidden}
+.card .av img{width:100%;height:100%;object-fit:cover}
+.card b{display:block;font-size:17px;overflow-wrap:anywhere}
+.card span{display:block;font-size:12.5px;color:var(--sub);line-height:1.5}
+.lead{font-size:16px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--sub)}
+.find input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:min(320px,100%)}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 6px}
+.sub h4{font-size:15.5px;margin:18px 0 6px}
+.sub p.num{padding-left:14px}
+.notice{border:1px solid var(--line);background:var(--soft);padding:8px 12px;font-size:13.5px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="../../../">WBD 위키</a><nav aria-label="문서 이동"><a href="../../../">대문</a><a href="../../../#players">선수</a><a href="../../../team/">팀</a><a href="../../../season/">시즌·대회</a><a href="#" aria-current="page">_송글_</a></nav></div></div>
+<main class="sub">
+<p class="crumb">상위 문서: <a href="../">_송글_</a></p>
+<h1>_송글_/해체 분석</h1>
+<p class="meta">최근 수정: 2026-12-09</p>
+<div class="notice">이 문서는 _송글_의 타격과 투구를 구종·코스·카운트·라운드별로 뜯어본 분석이다. 결과는 공식 기록, 세부 지표는 분석기 원시 로그 기준이다. 선수 본인에게 건네는 글이라 말투가 편하다. <a href="../../../season/26-summer/">26 썸머</a> · 공식 기록(결과) + 분석기 원시 로그(과정)</div>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#h1"> 한 줄 결론</a></li><li><a href="#s1">1. 공식 기록 흐름</a></li><li><a href="#s2">2. 타격</a><ol><li><a href="#s2-1">2.1. 프로필과 등급</a></li><li><a href="#s2-2">2.2. 운 보정</a></li><li><a href="#s2-3">2.3. 타구 질과 홈런</a></li><li><a href="#s2-4">2.4. 구종별</a></li><li><a href="#s2-5">2.5. 코스</a></li><li><a href="#s2-6">2.6. 카운트와 타석 길이</a></li><li><a href="#s2-7">2.7. 존 접근</a></li><li><a href="#s2-8">2.8. 라운드별 변화와 리그 대응</a></li><li><a href="#s2-9">2.9. 타석 접근법 제안</a></li></ol></li><li><a href="#s3">3. 수비</a></li><li><a href="#s4">4. 리그 공략과 다음 시즌</a><ol><li><a href="#h2"> 리그가 _송글_을 상대하는 법</a></li><li><a href="#h3"> 상대 수준별</a></li><li><a href="#h4"> 다음 시즌 시나리오</a></li></ol></li><li><a href="#s5">5. 강점·약점·보완</a></li><li><a href="#h5"> 덤: Slaris와 비교</a></li><li><a href="#h6"> 참고와 한계</a></li></ol></nav>
+<h2 id="h1">한 줄 결론</h2>
+<p>_송글_은 26S 54타석에서 홈런 5개·wOBA .449(17/85)를 친 175cm 우타 좌익수야. 1R(.385/.923, 3HR)과 8월(.364/1.000, 2HR)은 리그 상위권이었는데 9월에 14타석 .077로 무너졌어. 9월 하락엔 세 가지가 겹쳤어. 리그가 바깥쪽을 61%까지 늘렸고, 스윙 타입을 스윕(5)으로 바꾼 뒤 EV가 107.5에서 97.5로 떨어졌고, BABIP 불운(약 −.10)까지 겹쳤어. 시즌 전체 운은 중립이라 .449는 거의 실력이야. 약점은 바깥쪽(K 53%)과 2S(.118, K 50%)야.</p>
+<div class="tw"><table class="st"><thead><tr><th>구분</th><th>26S</th><th>판단</th></tr></thead><tbody><tr><th>공식 타격</th><td>54타석 .300/.720, 5HR, K 18.5%, BB 5.6%, wOBA .449 (17/85)</td><td>운 중립</td></tr><tr><th>원시 로그 타구</th><td>EV 100.4, 발사각 10.4°, 반대쪽 42%</td><td>키 대비 평균</td></tr><tr><th>수비</th><td>좌익 38기회 OAA +0.8</td><td>평균 이상</td></tr></tbody></table></div>
+<p>보완 3개</p>
+<p class="num">1. 물리보정(3) 스윙 유지: 타입 3 EV 107.5, 스윕(5) EV 97.5.</p>
+<p class="num">2. 바깥쪽 대처: 바깥쪽 .167, K 53%, 헛스윙 64%.</p>
+<p class="num">3. 긴 타석: 4구 이상 타석 무안타(K 39%, BB 23%).</p>
+<h2 id="s1"><span class="n">1.</span>공식 기록 흐름</h2>
+<div class="tw"><table class="st"><thead><tr><th>라운드</th><th>타석</th><th>타율</th><th>장타율</th><th>HR</th><th>K%</th><th>BB%</th><th>wOBA</th></tr></thead><tbody><tr><th>26S 1R</th><td>28</td><td>.385</td><td>.923</td><td>3</td><td>21.4</td><td>7.1</td><td>.560</td></tr><tr><th>26S 2R 8월</th><td>12</td><td>.364</td><td>1.000</td><td>2</td><td>0.0</td><td>0.0</td><td>.584</td></tr><tr><th>26S 2R 9월</th><td>14</td><td>.077</td><td>.077</td><td>0</td><td>28.6</td><td>7.1</td><td>.112</td></tr><tr><th>26S 합계</th><td>54</td><td>.300</td><td>.720</td><td>5</td><td>18.5</td><td>5.6</td><td>.449 (17/85)</td></tr></tbody></table></div>
+<p>26S에 처음 뛴 선수야. 8월까지 40타석 홈런 5개로 장타력이 뛰어났어. 투구 기록은 없어.</p>
+<h2 id="s2"><span class="n">2.</span>타격</h2>
+<h3 id="s2-1"><span class="n">2.1.</span>프로필과 등급</h3>
+<p>우타, 175cm, 좌익수(일부 지명타자). 타격 등급 종합 45(정확 50, 파워 50, 컨택 35, 선구 55, 삼진 회피 40, 스윙 30). 배트 스피드 131.9로 리그(138.8)보다 느려.</p>
+<h3 id="s2-2"><span class="n">2.2.</span>운 보정</h3>
+<div class="tw"><table class="st"><thead><tr><th>기간</th><th>BABIP</th><th>기대</th><th>리그 BABIP / 기대</th><th>운</th></tr></thead><tbody><tr><th>1R</th><td>.471</td><td>.453</td><td>.371 / .421</td><td>약 +.07 (행운)</td></tr><tr><th>2R 8월</th><td>.222</td><td>.271</td><td>.323 / .384</td><td>약 +.01</td></tr><tr><th>2R 9월</th><td>.111</td><td>.285</td><td>.307 / .382</td><td>약 −.10 (불운)</td></tr><tr><th>26S 전체</th><td>.314</td><td>.363</td><td>.344 / .403</td><td>중립</td></tr></tbody></table></div>
+<p>1R엔 운이 조금 도왔고 9월엔 반대였어. 8월은 BABIP .222인데도 홈런 2개로 wOBA .584를 만들었어.</p>
+<h3 id="s2-3"><span class="n">2.3.</span>타구 질과 홈런</h3>
+<div class="tw"><table class="st"><thead><tr><th>지표</th><th>26S</th><th>리그</th></tr></thead><tbody><tr><th>EV</th><td>100.4</td><td>103.8</td></tr><tr><th>키 보정 EV (175cm)</th><td>약 0</td><td></td></tr><tr><th>발사각</th><td>10.4°</td><td>7.5°</td></tr><tr><th>땅볼</th><td>38%</td><td></td></tr><tr><th>방향 (당김/가운데/반대)</th><td>18/40/42</td><td></td></tr></tbody></table></div>
+<p>홈런 5개는 슬라이더 2·포심·스플리터·커브를 전부 반대쪽·가운데로 넘긴 거야. 카운트는 0-0, 0-1, 1-1 같은 이른 카운트였어. 변화구 홈런이 많다는 게 특징이야. 브레이킹을 맞히면 EV 108·발사각 30°였어.</p>
+<h3 id="s2-4"><span class="n">2.4.</span>구종별</h3>
+<div class="tw"><table class="st"><thead><tr><th>구분</th><th>결과</th><th>헛스윙</th><th>EV</th></tr></thead><tbody><tr><th>직구 계열</th><td>.241/.414</td><td>27%</td><td>94.1</td></tr><tr><th>136+ 빠른 직구</th><td>.294/.529</td><td>26%</td><td>90.5</td></tr><tr><th>브레이킹</th><td>.444/1.444, 3HR, K 46%</td><td>74%</td><td>107.8</td></tr><tr><th>오프스피드</th><td>.385/.769</td><td>28%</td><td>112.2</td></tr></tbody></table></div>
+<p>보통 타자랑 반대야. 직구는 약하게(EV 94) 맞고, 변화구는 헛스윙이 많지만 맞으면 장타야. 빠른 직구 EV 90.5는 배트 스피드가 느린 게 원인으로 보여.</p>
+<h3 id="s2-5"><span class="n">2.5.</span>코스</h3>
+<div class="tw"><table class="st"><thead><tr><th>코스</th><th>결과</th></tr></thead><tbody><tr><th>몸쪽</th><td>.423/.731, 2HR, K 3%</td></tr><tr><th>바깥쪽</th><td>.167/.556, 2HR, K 53%, 헛스윙 64%</td></tr><tr><th>높은 공</th><td>.273/.364, EV 79</td></tr></tbody></table></div>
+<p>몸쪽은 거의 삼진이 없고 잘 쳐. 바깥쪽은 맞으면 EV 111인데 절반이 삼진이야. 높은 공은 뜬공(발사각 22°)이 약하게 나갔어.</p>
+<h3 id="s2-6"><span class="n">2.6.</span>카운트와 타석 길이</h3>
+<div class="tw"><table class="st"><thead><tr><th>상황</th><th>결과</th><th>리그</th></tr></thead><tbody><tr><th>초구 결과</th><td>.444/.833, 2HR</td><td>.410/.739</td></tr><tr><th>2~3구 타석</th><td>.333/.833, K 25%</td><td></td></tr><tr><th>4구 이상 타석</th><td>.000, K 39%, BB 23%</td><td></td></tr><tr><th>2스트라이크</th><td>.118/.176, K 50%</td><td>.193/.327</td></tr></tbody></table></div>
+<p>장타는 전부 3구 안에서 나왔어. 타석이 길어지면 볼넷 아니면 삼진이야.</p>
+<h3 id="s2-7"><span class="n">2.7.</span>존 접근</h3>
+<div class="tw"><table class="st"><thead><tr><th>지표</th><th>26S</th></tr></thead><tbody><tr><th>존 안 스윙</th><td>78%</td></tr><tr><th>한가운데 스윙</th><td>100%</td></tr><tr><th>존 밖 스윙</th><td>57%</td></tr><tr><th>초구 스윙</th><td>76% (리그 48%)</td></tr><tr><th>타석당 투구 수</th><td>2.58</td></tr></tbody></table></div>
+<p>초구부터 적극적으로 치는 타자야. 한가운데는 다 치고 존 안 스윙도 78%로 높아. 존 밖 57%는 리그 평균보다 높은 편이야.</p>
+<h3 id="s2-8"><span class="n">2.8.</span>라운드별 변화와 리그 대응</h3>
+<div class="tw"><table class="st"><thead><tr><th>라운드</th><th>결과</th><th>리그 투구</th><th>EV</th><th>스윙 타입</th></tr></thead><tbody><tr><th>1R</th><td>.423/.885, 3HR</td><td>바깥 45%, 직구 62%</td><td>107.5</td><td>3</td></tr><tr><th>2R 8월</th><td>.364/1.000, 2HR</td><td>몸쪽 68%, 직구 36%</td><td>98.4</td><td>5 섞음</td></tr><tr><th>2R 9월</th><td>.071/.071</td><td>바깥 61%, 초구 직구 86%</td><td>87.2</td><td>5 위주</td></tr></tbody></table></div>
+<div class="tw"><table class="st"><thead><tr><th>스윙 타입</th><th>타구</th><th>EV</th><th>발사각</th><th>배트 스피드</th></tr></thead><tbody><tr><th>3 물리보정</th><td>20</td><td>107.5</td><td>8.7°</td><td>136.8</td></tr><tr><th>5 스윕</th><td>14</td><td>97.5</td><td>20.9°</td><td>129.4</td></tr></tbody></table></div>
+<p>1R의 물리보정 스윙이 가장 좋았어. 스윕에서 배트 스피드가 7 떨어지고 EV도 10 낮아졌어. 9월엔 리그가 바깥쪽으로 밀어붙였고, 빠른 직구도 7타수 1안타(EV 83)로 못 이겨냈어.</p>
+<h3 id="s2-9"><span class="n">2.9.</span>타석 접근법 제안</h3>
+<ul><li>물리보정 스윙으로 돌아가기. 1R의 타구(EV 107.5, 발사각 9°)가 가장 좋았어.</li><li>바깥 존 밖 공 참기. 바깥 존 안 공은 밀어서 넘길 힘이 있어.</li><li>초구 공격성은 유지. 초구 .444/.833이야.</li></ul>
+<h2 id="s3"><span class="n">3.</span>수비</h2>
+<div class="tw"><table class="st"><thead><tr><th>포지션</th><th>기회</th><th>OAA</th></tr></thead><tbody><tr><th>좌익</th><td>38</td><td>+0.8</td></tr></tbody></table></div>
+<p>좌익 수비는 평균보다 조금 좋아.</p>
+<h2 id="s4"><span class="n">4.</span>리그 공략과 다음 시즌</h2>
+<h3 id="h2">리그가 _송글_을 상대하는 법</h3>
+<ul><li>바깥쪽으로 밀어붙인다(9월 61%).</li><li>초구는 빠른 직구로(9월 86%). 변화구를 존에 넣으면 넘어가.</li><li>2S까지 끌고 간다.</li></ul>
+<h3 id="h3">상대 수준별</h3>
+<p>상위 투수 .267/.467(K 27%), 중위 .412/.824, 하위 .333/.667. 강한 투수엔 존 밖 스윙이 81%로 많이 따라갔어.</p>
+<h3 id="h4">다음 시즌 시나리오</h3>
+<div class="tw"><table class="st"><thead><tr><th>시나리오</th><th>조건</th><th>wOBA</th></tr></thead><tbody><tr><th>기본</th><td>26S 시즌 전체 수준</td><td>.40~.43</td></tr><tr><th>상승</th><td>물리보정 유지 + 바깥 대처</td><td>.48 이상 (1R 수준)</td></tr><tr><th>하락</th><td>9월 패턴 지속</td><td>.30 안팎</td></tr></tbody></table></div>
+<h2 id="s5"><span class="n">5.</span>강점·약점·보완</h2>
+<p>강점</p>
+<ul><li>이른 카운트 장타력(홈런 5개 모두 3구 안).</li><li>변화구를 맞히면 장타(EV 108~112).</li><li>몸쪽 대응(.423, K 3%).</li><li>좌익 수비 평균 이상.</li></ul>
+<p>약점</p>
+<ul><li>바깥쪽 K 53%, 2S K 50%.</li><li>배트 스피드 131.9, 빠른 직구 EV 90.</li><li>스윕 스윙에서 타구 약화.</li></ul>
+<p>보완 3개</p>
+<p class="num">1. 물리보정 스윙 유지.</p>
+<p class="num">2. 바깥 존 밖 공 참기.</p>
+<p class="num">3. 빠른 직구 타이밍(배트 스피드) 보완.</p>
+<h2 id="h5">덤: Slaris와 비교</h2>
+<ul><li>둘 다 26S 2R에 스윕으로 바꾼 뒤 타구가 약해졌어. _송글_은 EV 107.5→97.5, 배트 스피드 136.8→129.4로 Slaris와 같은 패턴이야.</li><li>둘 다 9월에 리그가 빠른 직구로 정면 승부를 걸었고, 빠른 직구 대처가 공통 숙제야.</li></ul>
+<h2 id="h6">참고와 한계</h2>
+<ul><li>결과 수치는 공식 기록, 구종·코스·타구 같은 과정 수치는 분석기 원시 로그(26S) 기준이야. 원시 로그는 완전히 정확하지 않아.</li><li>54타석, 라운드별 12~28타석이라 표본이 작아.</li><li>운 보정은 (BABIP − 기대 BABIP)에서 리그 차이를 뺀 값이야. 타자는 양수가 행운이야.</li></ul>
+<div class="clear"></div>
+</main>
+<script>
+(function(){var t=document.createElement('div');t.id='fntip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+function show(a){var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;var c=li.cloneNode(true),fb=c.querySelector('.fb');if(fb)fb.remove();
+t.innerHTML='<b>'+a.textContent+'</b>';t.appendChild(document.createTextNode(c.textContent.trim()));t.style.display='block';
+var r=a.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=Math.max(12,Math.min(r.left,window.innerWidth-w-12)),y=r.top-h-6;if(y<8)y=r.bottom+6;
+t.style.left=(x+window.scrollX)+'px';t.style.top=(y+window.scrollY)+'px';}
+function hide(){t.style.display='none';}
+document.querySelectorAll('a.fr').forEach(function(a){a.addEventListener('mouseenter',function(){show(a)});a.addEventListener('focus',function(){show(a)});a.addEventListener('mouseleave',hide);a.addEventListener('blur',hide);});
+document.querySelectorAll('[data-dday]').forEach(function(e){var d=new Date(e.getAttribute('data-dday')+'T00:00:00+09:00'),n=Math.ceil((d-new Date())/86400000);e.textContent=n>0?'입대까지 D-'+n:(n===0?'오늘 입대':'입대 '+(-n)+'일째');});
+var q=document.getElementById('q');if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.card').forEach(function(c){var ok=!v||c.getAttribute('data-k').indexOf(v)>=0;c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('qn').textContent=n+'명';});}
+})();
+</script>
+</body>
+</html>
